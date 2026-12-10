@@ -1,0 +1,7 @@
+{
+  "FlipBoxes": {"agents": ["north", "south"], "expert": "scripts/environments/state_machine/flip_boxes_ik.py", "learned": "scripts/environments/state_machine/flip_boxes_ik.py", "scene_package": "FlipBoxes_v2", "gym_id": "Flip-Boxes-Hybrid-Factory-v0"},
+  "CoverObjects": {"agents": ["north_left", "north_right", "south_left", "south_right"], "expert": "scripts/environments/state_machine/cover_objects_teacher.py", "learned": "scripts/environments/state_machine/cover_objects_hybrid_rollout.py", "scene_package": "CoverObjects_FourAgents_v2", "gym_id": "CoverObjectsFour-Hybrid-Factory-v0"},
+  "EasyDesk": {"agents": ["north_left", "south_left", "south_right"], "expert": "scripts/tools/desk_assembly_groot_eval.py", "learned": "scripts/tools/desk_assembly_groot_eval.py", "scene_package": "PegInHole_Eash_Desk_v3", "gym_id": "PegInHole-Easy-Desk-Hybrid-Factory-v0"},
+  "ChairAssembly": {"agents": ["north_left", "south_left", "south_right"], "expert": "scripts/environments/state_machine/chair_assembly_ee_teacher.py", "learned": "scripts/environments/state_machine/chair_assembly_ee_teacher.py", "scene_package": "PegInHole_Middle_Chair_v1", "gym_id": "PegInHole-Medium-Chair-Hybrid-Factory-v0"},
+  "TakingBalls": {"agents": ["north", "south"], "expert": "scripts/environments/state_machine/taking_balls_paper_runtime.py", "learned": "scripts/environments/state_machine/taking_balls_paper_runtime.py", "scene_package": "TakingBalls", "gym_id": "TakingBalls-Hybrid-Factory-v0"}
+}

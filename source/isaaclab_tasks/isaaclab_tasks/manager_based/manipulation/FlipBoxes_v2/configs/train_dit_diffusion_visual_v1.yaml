@@ -1,0 +1,55 @@
+dataset:
+  repo_id: flip_boxes_visual_dit_v1
+  root: /home/unist/lde/IsaacLab/logs/flip_boxes_lerobot_v1
+
+policy:
+  type: dit_diffusion
+  device: cuda
+  push_to_hub: false
+
+  input_features:
+    observation.state:
+      type: STATE
+      shape: [32]
+    observation.images.north_wrist_rgb:
+      type: VISUAL
+      shape: [3, 256, 256]
+    observation.images.south_wrist_rgb:
+      type: VISUAL
+      shape: [3, 256, 256]
+    observation.images.north_rear_rgb:
+      type: VISUAL
+      shape: [3, 256, 256]
+    observation.images.south_rear_rgb:
+      type: VISUAL
+      shape: [3, 256, 256]
+
+  output_features:
+    action:
+      type: ACTION
+      shape: [12]
+
+  n_obs_steps: 2
+  horizon: 16
+  n_action_steps: 8
+  hidden_size: 512
+  depth: 8
+  num_heads: 8
+  mlp_ratio: 4.0
+  dropout: 0.0
+  time_embed_dim: 256
+  noise_scheduler_type: DDIM
+  num_train_timesteps: 100
+  num_inference_steps: 20
+  beta_schedule: squaredcos_cap_v2
+  prediction_type: epsilon
+
+output_dir: /home/unist/lde/IsaacLab/logs/flip_boxes_dit_diffusion_v1
+batch_size: 8
+steps: 50000
+save_freq: 5000
+log_freq: 200
+num_workers: 4
+
+wandb:
+  enable: false

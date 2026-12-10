@@ -1,0 +1,3530 @@
+{
+  "schema": 1,
+  "scope": "Core benchmark source, retained datasets and checkpoints, and regenerable Git LFS transport metadata.",
+  "source_isaaclab_commit": "3e73d6dd79080fd7632488c061052a6edd52e230",
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 1010,
+      "sha256": "265dc070902e73e7dc7dc2165d8d9e21ee236225149ec81cb58069e5d004a049"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 81,
+      "sha256": "a29603c1064845869ae4fd60262c843637c705cd43f853594d3b78867dc49b5f"
+    },
+    {
+      "path": ".github/workflows/source-checks.yml",
+      "bytes": 634,
+      "sha256": "409dd580cf7fbfe0d831cd0fc4bc8951dbbf1a40664c87083c7de4de7a5fd32c"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 469,
+      "sha256": "e9b38d6ed5402d1f4ee1b0a61f0959d6ccd9a275d118789583fbcb8d00a6ffab"
+    },
+    {
+      "path": "ASSET_PROVENANCE.md",
+      "bytes": 797,
+      "sha256": "d3fe39586b8ec95a28b568b311f914addcba91342a3ccc4e7a48f65444a61da3"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6825,
+      "sha256": "71bd69fef9e6efe6284a9d287f4452d4ffa7a13c5006c36c08ff6c6702cdef2b"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 991,
+      "sha256": "6917adc7e6e73fe37709eb73efd44342943a53bb2011cc9473675b49f1595019"
+    },
+    {
+      "path": "artifact_catalog.json",
+      "bytes": 28641,
+      "sha256": "04da8ebe6a9c1b8bf891e94063e32f4aa188cc6f4fd63c03270c903da2d480fa"
+    },
+    {
+      "path": "artifact_manifest.json",
+      "bytes": 6984368,
+      "sha256": "dcec9c6bb354242bc6d062196d5ba369c42f5c41ee0bb8862d9f6070d2d5bbc1"
+    },
+    {
+      "path": "configs/legacy_layouts.json",
+      "bytes": 271,
+      "sha256": "9a2526be2d1c117cc61c74b44bfe282ec1052e049372385d65bb1e4f3353e172"
+    },
+    {
+      "path": "configs/tasks.json",
+      "bytes": 1483,
+      "sha256": "658a87e38e56a98722c7f78b055d2d6d87f9f3979c83ee0db734de5635b35fb2"
+    },
+    {
+      "path": "docs/DATA_AND_MODELS.md",
+      "bytes": 5525,
+      "sha256": "3bdf9c5be8a548008179b2aa19e8fc99c2369200d69d4ef42618229c6d83c402"
+    },
+    {
+      "path": "docs/INSTALLATION.md",
+      "bytes": 4203,
+      "sha256": "8eac6c132bfa05335305798c23ae59f8d12daf1cec2dc0bc2231080563e5e761"
+    },
+    {
+      "path": "docs/LOCAL_BUNDLE.md",
+      "bytes": 7520,
+      "sha256": "e67c0ff0c4229c5afd27b2fa216037090a85d8f8887a8e151dd0a2a84564bebe"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "bytes": 2485,
+      "sha256": "f71ae05d202728f3cc1aa8e478b0ee822c5c9303fec9d9a6c5ffccfca1ef863b"
+    },
+    {
+      "path": "large_file_parts.json",
+      "bytes": 89893,
+      "sha256": "4257c91ee4164f23527f0c57e60becc74a5c5e9237b543af9a37551b73b80081"
+    },
+    {
+      "path": "licenses/Isaac-GR00T-LICENSE.txt",
+      "bytes": 11357,
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "path": "licenses/IsaacLab-LICENSE.txt",
+      "bytes": 1630,
+      "sha256": "df351ebfa8af317bf5a9ad83df63a8b68e4f5c04b71f30767cdb27aa434eac62"
+    },
+    {
+      "path": "licenses/Qwen2.5-VL-LICENSE.txt",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/openpi-LICENSE.txt",
+      "bytes": 11356,
+      "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+    },
+    {
+      "path": "mavla/__init__.py",
+      "bytes": 104,
+      "sha256": "a7b95b6eb327d9672be541bd49d9da7c27b8de77467fdefa310938b6ce0c3e6e"
+    },
+    {
+      "path": "mavla/__main__.py",
+      "bytes": 48,
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    {
+      "path": "mavla/cli.py",
+      "bytes": 6802,
+      "sha256": "ce2688870bf53fec05439f6159028807086bdda92f6320f24c9a8380f3570a22"
+    },
+    {
+      "path": "mavla/project.py",
+      "bytes": 2083,
+      "sha256": "b0e4e303e4a6e1cdbda68ac85deeba5fe4c8a1fbcd2e46f7c8c7e5568a6fbdf1"
+    },
+    {
+      "path": "mavla/relocation.py",
+      "bytes": 4732,
+      "sha256": "2ca988ce2337a00c3c916d7e42aa7370b27acf688e6743e7e77d9837388f9601"
+    },
+    {
+      "path": "mavla/runtime.py",
+      "bytes": 9284,
+      "sha256": "02199354502a2ae3b6b2b88a0c68352400cad6c2ba372da16ca601be2c0476b0"
+    },
+    {
+      "path": "mavla_paths.py",
+      "bytes": 2740,
+      "sha256": "91c3882390bb24d460133a142dee8b045d99811fc97cc65cd344190d4bc7e820"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 433,
+      "sha256": "51e79bea7827622cad26451fd84878cd0ba412da7c384768624bd361a769d53c"
+    },
+    {
+      "path": "requirements/runtime.txt",
+      "bytes": 431,
+      "sha256": "029305a3c9e59a329ad19cc72c3a42d6caa0f7b6bfc6f0a6be13069855ef8b3c"
+    },
+    {
+      "path": "scripts/env.sh",
+      "bytes": 1089,
+      "sha256": "4cc6514b33b33010253ce905893a6c18b6e4bab3b04fc2d6e0d26d2ec1b85ea3"
+    },
+    {
+      "path": "scripts/environments/state_machine/chair_assembly_ee_teacher.py",
+      "bytes": 167839,
+      "sha256": "f74893935a199a73c208846db650a8d6783f85d8da1c037927e8e8bb08355271",
+      "original_sha256": "f74893935a199a73c208846db650a8d6783f85d8da1c037927e8e8bb08355271"
+    },
+    {
+      "path": "scripts/environments/state_machine/chair_assembly_motion_planner.py",
+      "bytes": 41910,
+      "sha256": "a30b14d4eccf0adcb9c1922207a1208d61231f7b9fb9694a17dc2ca8b9002872",
+      "original_sha256": "a30b14d4eccf0adcb9c1922207a1208d61231f7b9fb9694a17dc2ca8b9002872"
+    },
+    {
+      "path": "scripts/environments/state_machine/chair_phase_diagnostics.py",
+      "bytes": 46081,
+      "sha256": "ea6152e6d7915203603bfcfc161fd0284b516ed5720b027e8be5b988ceac5c7b",
+      "original_sha256": "ea6152e6d7915203603bfcfc161fd0284b516ed5720b027e8be5b988ceac5c7b"
+    },
+    {
+      "path": "scripts/environments/state_machine/cover_objects_hybrid_rollout.py",
+      "bytes": 45668,
+      "sha256": "8f7e8fee963df3c6bb43bb5626aa94c7096ad490716d4b389f4958c4233c7165",
+      "original_sha256": "8f7e8fee963df3c6bb43bb5626aa94c7096ad490716d4b389f4958c4233c7165"
+    },
+    {
+      "path": "scripts/environments/state_machine/cover_objects_preflight.py",
+      "bytes": 10120,
+      "sha256": "a3c1d574fb3d01c7c8c8b44e8669508d7c9b90a49c8520068b465afb6ab6add6",
+      "original_sha256": "a3c1d574fb3d01c7c8c8b44e8669508d7c9b90a49c8520068b465afb6ab6add6"
+    },
+    {
+      "path": "scripts/environments/state_machine/cover_objects_teacher.py",
+      "bytes": 36885,
+      "sha256": "c586fa1b659f2dcd6594edfb76dabd6a09fc693cd98878e5322b9386d30f38c0",
+      "original_sha256": "c586fa1b659f2dcd6594edfb76dabd6a09fc693cd98878e5322b9386d30f38c0"
+    },
+    {
+      "path": "scripts/environments/state_machine/desk_assembly_ee_teacher.py",
+      "bytes": 89658,
+      "sha256": "c1db09d0dd007927d74676318a68f09919f906287ba9172746c16e395d375735",
+      "original_sha256": "c1db09d0dd007927d74676318a68f09919f906287ba9172746c16e395d375735"
+    },
+    {
+      "path": "scripts/environments/state_machine/desk_assembly_groot_eval.py",
+      "bytes": 113814,
+      "sha256": "a537176d12100ebe39dea6e51743fde29ffd35068d141ae19a78cb90c68c78dc",
+      "original_sha256": "a537176d12100ebe39dea6e51743fde29ffd35068d141ae19a78cb90c68c78dc"
+    },
+    {
+      "path": "scripts/environments/state_machine/flip_boxes_ik.py",
+      "bytes": 575344,
+      "sha256": "1d6499e91722e59b28a32ce622537ed4fb1020168c3bfea251e4633a0a36e433",
+      "original_sha256": "1d6499e91722e59b28a32ce622537ed4fb1020168c3bfea251e4633a0a36e433"
+    },
+    {
+      "path": "scripts/environments/state_machine/mavla_paths.py",
+      "bytes": 2740,
+      "sha256": "91c3882390bb24d460133a142dee8b045d99811fc97cc65cd344190d4bc7e820"
+    },
+    {
+      "path": "scripts/environments/state_machine/taking_balls_groot.py",
+      "bytes": 4176,
+      "sha256": "43a4a792a6a648e2c6ab2be54ff84c1b586401e57f74eff81f64744394a48f82",
+      "original_sha256": "43a4a792a6a648e2c6ab2be54ff84c1b586401e57f74eff81f64744394a48f82"
+    },
+    {
+      "path": "scripts/environments/state_machine/taking_balls_groot_paper_instrumented.py",
+      "bytes": 5629,
+      "sha256": "1815d97a2f1ac3afeaa595f0bb7b9cd4ebde46c6435c9ff9b72044b4b40654d9",
+      "original_sha256": "1815d97a2f1ac3afeaa595f0bb7b9cd4ebde46c6435c9ff9b72044b4b40654d9"
+    },
+    {
+      "path": "scripts/environments/state_machine/taking_balls_ik.py",
+      "bytes": 70360,
+      "sha256": "4fb74d1e4bc546fef15c957a8551bc7edb02d60192d87f5ef4c6f88c06ce2296",
+      "original_sha256": "4fb74d1e4bc546fef15c957a8551bc7edb02d60192d87f5ef4c6f88c06ce2296"
+    },
+    {
+      "path": "scripts/environments/state_machine/taking_balls_paper_runtime.py",
+      "bytes": 73698,
+      "sha256": "dea0b8f1b150c5521af386a3383042d89dc0c146f1716268c7ea5f11044764fb",
+      "original_sha256": "dea0b8f1b150c5521af386a3383042d89dc0c146f1716268c7ea5f11044764fb"
+    },
+    {
+      "path": "scripts/environments/state_machine/taking_balls_pi05.py",
+      "bytes": 3595,
+      "sha256": "c72dcdcf238a0fd78d1da3c13b5ea749bd54f9ff1b85e76f7eb2c872119b3905",
+      "original_sha256": "c72dcdcf238a0fd78d1da3c13b5ea749bd54f9ff1b85e76f7eb2c872119b3905"
+    },
+    {
+      "path": "scripts/environments/state_machine/taking_balls_pi05_cartesian_rotvec.py",
+      "bytes": 2394,
+      "sha256": "791ee1c5039df17b0efc685b1b868cbf4a205ad1a2f8920bb4abbe86e6681506",
+      "original_sha256": "791ee1c5039df17b0efc685b1b868cbf4a205ad1a2f8920bb4abbe86e6681506"
+    },
+    {
+      "path": "scripts/environments/state_machine/taking_balls_pi05_paper_instrumented.py",
+      "bytes": 2812,
+      "sha256": "64e05ea15508c30102cdbc785ec8ae5a38746602b8d22f96fcba35790a8cb68a",
+      "original_sha256": "64e05ea15508c30102cdbc785ec8ae5a38746602b8d22f96fcba35790a8cb68a"
+    },
+    {
+      "path": "scripts/environments/state_machine/taking_balls_visual_done.py",
+      "bytes": 6674,
+      "sha256": "bfc3cad75dcf8056bb92aa67f96cc705f22e8a01b9b41c38efb65dc433e931b0",
+      "original_sha256": "bfc3cad75dcf8056bb92aa67f96cc705f22e8a01b9b41c38efb65dc433e931b0"
+    },
+    {
+      "path": "scripts/prepare_github_artifacts.sh",
+      "bytes": 451,
+      "sha256": "c004213246a7d3201debab641861b0010d7b9b94b9d5a832d99a0fe59d536ab4"
+    },
+    {
+      "path": "scripts/tools/aggregate_takingballs_paper_tables.py",
+      "bytes": 16166,
+      "sha256": "8b98ede59d500f3368c93f3b08154f5b0463e5874f0c569681b734283aedd52e",
+      "original_sha256": "8b98ede59d500f3368c93f3b08154f5b0463e5874f0c569681b734283aedd52e"
+    },
+    {
+      "path": "scripts/tools/chair_table23_protocol.py",
+      "bytes": 42443,
+      "sha256": "06aa97f10d010ce4488278c4cfb2172c39242e766c2443f4815ad0a401a6d568",
+      "original_sha256": "06aa97f10d010ce4488278c4cfb2172c39242e766c2443f4815ad0a401a6d568"
+    },
+    {
+      "path": "scripts/tools/desk_assembly_groot_eval.py",
+      "bytes": 116704,
+      "sha256": "b5932a18769702ccd17c4f373aa4167f278aa6e2a775cd6fa6256ba603ece9d7",
+      "original_sha256": "b5932a18769702ccd17c4f373aa4167f278aa6e2a775cd6fa6256ba603ece9d7"
+    },
+    {
+      "path": "scripts/tools/evaluate_chair_final_ablation.py",
+      "bytes": 64582,
+      "sha256": "6b5b7b05363d4dcde6718f34ea17819b44b38008e6cd1005a15ec5a39a3fb9de",
+      "original_sha256": "4cb7e426f294974d22dff8442e0593a7ce1db60d9a5974b057e1042b0f2f5224"
+    },
+    {
+      "path": "scripts/tools/evaluate_takingballs_paper_tables.py",
+      "bytes": 27023,
+      "sha256": "4f85ced9a2a0830dbf4fd6d18353753caf5e64a0159b576f79a9c3aa38db4cf2",
+      "original_sha256": "1e554feb44d1b59cd381585232f4821279421009303e634679391efae6e6a305"
+    },
+    {
+      "path": "scripts/tools/mavla_paths.py",
+      "bytes": 2740,
+      "sha256": "91c3882390bb24d460133a142dee8b045d99811fc97cc65cd344190d4bc7e820"
+    },
+    {
+      "path": "scripts/tools/serve_easy_desk_pi05.py",
+      "bytes": 7837,
+      "sha256": "7f3c56a86e50791cf591bcebe81156c5575bf69d246d04d04049ac8888ecd3d0",
+      "original_sha256": "049b139b73b8ef63f373a05db11397e51d75b58985bc84025c4f7ddb98cf2960"
+    },
+    {
+      "path": "scripts/tools/serve_takingballs_oracle_coordinator.py",
+      "bytes": 4512,
+      "sha256": "bf9ca049cc47bab5e4f8965681f8d6e2475a083190eedf8495b1cf6c9d4dca8d",
+      "original_sha256": "bf9ca049cc47bab5e4f8965681f8d6e2475a083190eedf8495b1cf6c9d4dca8d"
+    },
+    {
+      "path": "scripts/tools/serve_takingballs_pi05_pure_official_flow_checkpoint.py",
+      "bytes": 3069,
+      "sha256": "69b3eddc82c9b24faa3929db768e23b92372e31ad0a8fe527502de44f1422395",
+      "original_sha256": "69b3eddc82c9b24faa3929db768e23b92372e31ad0a8fe527502de44f1422395"
+    },
+    {
+      "path": "scripts/tools/takingballs_eval_artifacts.py",
+      "bytes": 760,
+      "sha256": "1606dc12941e7b65cecb118e19bbe6d7588b93d487e8d5163860470aed4ce9fc",
+      "original_sha256": "1606dc12941e7b65cecb118e19bbe6d7588b93d487e8d5163860470aed4ce9fc"
+    },
+    {
+      "path": "scripts/tools/takingballs_paper_instrumentation.py",
+      "bytes": 21737,
+      "sha256": "ca12d043dc1850fcbbc3fd82193373b19ec597b681cbd60e6eba64c904ff75eb",
+      "original_sha256": "ca12d043dc1850fcbbc3fd82193373b19ec597b681cbd60e6eba64c904ff75eb"
+    },
+    {
+      "path": "scripts/tools/test/test_coverobjects_contract.py",
+      "bytes": 49358,
+      "sha256": "31be4c3bb9ff62eff016faab1d0adc77cce50c7acac4ec114750ee03b5d6f1d2",
+      "original_sha256": "24ae1187cfb2cc215f875658f6dc8b47f13af4c5050850dfaca2e7bf2335375c"
+    },
+    {
+      "path": "scripts/tools/test/test_flipboxes_joint_action_contract.py",
+      "bytes": 6061,
+      "sha256": "cb297de52a49a49d13e8e4ee6941fcab210489cae301f96b7df568f06d83b2f2",
+      "original_sha256": "cb297de52a49a49d13e8e4ee6941fcab210489cae301f96b7df568f06d83b2f2"
+    },
+    {
+      "path": "scripts/tools/test/test_flipboxes_staged_policy_coordinator.py",
+      "bytes": 10179,
+      "sha256": "501b39a0efa55d6c9172a4062c838955c61068b10d6b00df1b9a9e4ea70a88f3",
+      "original_sha256": "501b39a0efa55d6c9172a4062c838955c61068b10d6b00df1b9a9e4ea70a88f3"
+    },
+    {
+      "path": "scripts/tools/test/test_flipboxes_staged_policy_execution.py",
+      "bytes": 24070,
+      "sha256": "369f55806d96d25a15dfe90a21a4338bd0d6baa2d58c375994836469271bca20",
+      "original_sha256": "369f55806d96d25a15dfe90a21a4338bd0d6baa2d58c375994836469271bca20"
+    },
+    {
+      "path": "scripts/tools/test_aggregate_takingballs_paper_tables.py",
+      "bytes": 3925,
+      "sha256": "1785985e3c90e00b3eb0485473b0fae639cbe08c1fb8608295298837836b48e9",
+      "original_sha256": "1785985e3c90e00b3eb0485473b0fae639cbe08c1fb8608295298837836b48e9"
+    },
+    {
+      "path": "scripts/tools/test_chair_memory_predecessor_contract.py",
+      "bytes": 2474,
+      "sha256": "4edd43198623ffcdef6722335b7511640476799eee24bfa54b4d3303a3db8a63",
+      "original_sha256": "4edd43198623ffcdef6722335b7511640476799eee24bfa54b4d3303a3db8a63"
+    },
+    {
+      "path": "scripts/tools/test_takingballs_eval_artifacts.py",
+      "bytes": 1560,
+      "sha256": "166fd6a1a8cfcc17148954416d96cbd56763bf6a979cb9dabc38916a39d05b94",
+      "original_sha256": "166fd6a1a8cfcc17148954416d96cbd56763bf6a979cb9dabc38916a39d05b94"
+    },
+    {
+      "path": "source/isaaclab/isaaclab/controllers/config/data/lula_franka_gen.urdf",
+      "bytes": 14972,
+      "sha256": "33077eb6b9574bc1a0f2321a3ac694f6b8cbd952b867378f689ac1767ae9dfa8",
+      "original_sha256": "33077eb6b9574bc1a0f2321a3ac694f6b8cbd952b867378f689ac1767ae9dfa8"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/__init__.py",
+      "bytes": 760,
+      "sha256": "c54c0464d7602e586b55bda17a348deab0136c383f9d566161ea5fc0680e9f8f",
+      "original_sha256": "c54c0464d7602e586b55bda17a348deab0136c383f9d566161ea5fc0680e9f8f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assembly_cell.py",
+      "bytes": 38711,
+      "sha256": "1e004c28bfe24a14293b5a12594a0edd70efd80a04710a8221265d03124efc82",
+      "original_sha256": "1e004c28bfe24a14293b5a12594a0edd70efd80a04710a8221265d03124efc82"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/CylinderCase.mtl",
+      "bytes": 125,
+      "sha256": "b9077ba98430f622d3773a9e3c9a7954fa4cd46cd6b47eacf321bbd0d1ebf25f",
+      "original_sha256": "b9077ba98430f622d3773a9e3c9a7954fa4cd46cd6b47eacf321bbd0d1ebf25f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/CylinderCase.obj",
+      "bytes": 34772,
+      "sha256": "f76c8031ef9132d6f357b00c1bc17343305c002f49ec9c2899e5e1838afbc774",
+      "original_sha256": "f76c8031ef9132d6f357b00c1bc17343305c002f49ec9c2899e5e1838afbc774"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/CylinderCase.usd",
+      "bytes": 4443,
+      "sha256": "9bb091c70685df2acb06fca0c9812ebf34b8eb33b1095b1aba4a59e619cdaa13",
+      "original_sha256": "9bb091c70685df2acb06fca0c9812ebf34b8eb33b1095b1aba4a59e619cdaa13"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/CylinderObject.mtl",
+      "bytes": 125,
+      "sha256": "b9077ba98430f622d3773a9e3c9a7954fa4cd46cd6b47eacf321bbd0d1ebf25f",
+      "original_sha256": "b9077ba98430f622d3773a9e3c9a7954fa4cd46cd6b47eacf321bbd0d1ebf25f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/CylinderObject.obj",
+      "bytes": 16660,
+      "sha256": "5c58458c7659502a277bc4162c5b5c24b6a64846e709001c24016248bef021f0",
+      "original_sha256": "5c58458c7659502a277bc4162c5b5c24b6a64846e709001c24016248bef021f0"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/CylinderObject.usd",
+      "bytes": 4908,
+      "sha256": "343ad1d6f76716316216ee69faca0a67e9e406695fa4957fa7ded8bcb8ea7cec",
+      "original_sha256": "343ad1d6f76716316216ee69faca0a67e9e406695fa4957fa7ded8bcb8ea7cec"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/RailButton/RailButton_Button.mtl",
+      "bytes": 118,
+      "sha256": "3e59652f608885cbd5820b5c1431a26fa1e9d92c266b49e97e08987495dfe5ed",
+      "original_sha256": "3e59652f608885cbd5820b5c1431a26fa1e9d92c266b49e97e08987495dfe5ed"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/RailButton/RailButton_Button.obj",
+      "bytes": 18989,
+      "sha256": "2e26cb1485521dac4e3d7d3986c56d98db0f5bf581c4bf2bd8ccc85ce039ce41",
+      "original_sha256": "2e26cb1485521dac4e3d7d3986c56d98db0f5bf581c4bf2bd8ccc85ce039ce41"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/RailButton/RailButton_Button.usd",
+      "bytes": 14765,
+      "sha256": "c5f56c95c5700d7473c28d6b670271bc177de2def2a7aa4892e56f629046d44a",
+      "original_sha256": "c5f56c95c5700d7473c28d6b670271bc177de2def2a7aa4892e56f629046d44a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/RailButton/RailButton_Frame.mtl",
+      "bytes": 126,
+      "sha256": "2277f7823d606453b592f28856cbd1473c8a0543a968cbce31f470a59b4011fd",
+      "original_sha256": "2277f7823d606453b592f28856cbd1473c8a0543a968cbce31f470a59b4011fd"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/RailButton/RailButton_Frame.obj",
+      "bytes": 17430,
+      "sha256": "761411e1df26c490114eb628eb3754ef0c19d4c0e1d83d2509031a29be2259d8",
+      "original_sha256": "761411e1df26c490114eb628eb3754ef0c19d4c0e1d83d2509031a29be2259d8"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/RailButton/RailButton_Frame.usd",
+      "bytes": 13761,
+      "sha256": "301ad156a3b0df7d5d69e7d621bdc932470dd5ae1d4b8bdf48b3d2d50f53db50",
+      "original_sha256": "301ad156a3b0df7d5d69e7d621bdc932470dd5ae1d4b8bdf48b3d2d50f53db50"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/RectangleCase.mtl",
+      "bytes": 125,
+      "sha256": "b9077ba98430f622d3773a9e3c9a7954fa4cd46cd6b47eacf321bbd0d1ebf25f",
+      "original_sha256": "b9077ba98430f622d3773a9e3c9a7954fa4cd46cd6b47eacf321bbd0d1ebf25f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/RectangleCase.obj",
+      "bytes": 4658,
+      "sha256": "69f855c7670fdd57ac69ae70a3fe6e8425c1a03780034c04963684b562b22cf5",
+      "original_sha256": "69f855c7670fdd57ac69ae70a3fe6e8425c1a03780034c04963684b562b22cf5"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/RectangleCase.usd",
+      "bytes": 4377,
+      "sha256": "9419c13c51ece732424c04d22005001cf9d773293dfd1602955a2ed12b479bc6",
+      "original_sha256": "9419c13c51ece732424c04d22005001cf9d773293dfd1602955a2ed12b479bc6"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/RectangleObject.mtl",
+      "bytes": 125,
+      "sha256": "b9077ba98430f622d3773a9e3c9a7954fa4cd46cd6b47eacf321bbd0d1ebf25f",
+      "original_sha256": "b9077ba98430f622d3773a9e3c9a7954fa4cd46cd6b47eacf321bbd0d1ebf25f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/RectangleObject.obj",
+      "bytes": 2279,
+      "sha256": "0819ae119cfc419d24896868b63d7ea620d352992dc89ab0b75d6edbf8103b1d",
+      "original_sha256": "0819ae119cfc419d24896868b63d7ea620d352992dc89ab0b75d6edbf8103b1d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/RectangleObject.usd",
+      "bytes": 4963,
+      "sha256": "f9f004e26d8131ced7a4ae17c0b077bb7480d6b71df61c83e395821f41eee9ef",
+      "original_sha256": "f9f004e26d8131ced7a4ae17c0b077bb7480d6b71df61c83e395821f41eee9ef"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/TriangleCase.mtl",
+      "bytes": 125,
+      "sha256": "b9077ba98430f622d3773a9e3c9a7954fa4cd46cd6b47eacf321bbd0d1ebf25f",
+      "original_sha256": "b9077ba98430f622d3773a9e3c9a7954fa4cd46cd6b47eacf321bbd0d1ebf25f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/TriangleCase.obj",
+      "bytes": 3526,
+      "sha256": "54d256171ba67516da3824e9f11859af41644ec48d1b4f9cef297c1a0bb374da",
+      "original_sha256": "54d256171ba67516da3824e9f11859af41644ec48d1b4f9cef297c1a0bb374da"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/TriangleCase.usd",
+      "bytes": 4376,
+      "sha256": "f3c8bf364167574b17f716901d09fe655e307d405987205ff35407bb3621df37",
+      "original_sha256": "f3c8bf364167574b17f716901d09fe655e307d405987205ff35407bb3621df37"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/TriangleObject.mtl",
+      "bytes": 125,
+      "sha256": "b9077ba98430f622d3773a9e3c9a7954fa4cd46cd6b47eacf321bbd0d1ebf25f",
+      "original_sha256": "b9077ba98430f622d3773a9e3c9a7954fa4cd46cd6b47eacf321bbd0d1ebf25f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/TriangleObject.obj",
+      "bytes": 1719,
+      "sha256": "2e2b6d0ff172956dc86ca91983cf5b67a29cdee0870d4ae984a0809cc06deb64",
+      "original_sha256": "2e2b6d0ff172956dc86ca91983cf5b67a29cdee0870d4ae984a0809cc06deb64"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/TriangleObject.usd",
+      "bytes": 4916,
+      "sha256": "690615a7658561d0b6a35a8cfc6e3f216568ec7cf562214dd6adcba3bde6d50d",
+      "original_sha256": "690615a7658561d0b6a35a8cfc6e3f216568ec7cf562214dd6adcba3bde6d50d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/hybrid_conveyor.usd",
+      "bytes": 6656,
+      "sha256": "7abc06b874ab4dad813f72569116c9e90b3adb3217452aaa52b272b7c481ac4b",
+      "original_sha256": "7abc06b874ab4dad813f72569116c9e90b3adb3217452aaa52b272b7c481ac4b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/assets/hybrid_conveyor_segment.usda",
+      "bytes": 537,
+      "sha256": "96ede45ff33e91f139effd5c5ced2220a3348b5d547031da083d3b531b914912",
+      "original_sha256": "96ede45ff33e91f139effd5c5ced2220a3348b5d547031da083d3b531b914912"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/CoverObjects_FourAgents_v2/hybrid_factory_env_cfg.py",
+      "bytes": 54649,
+      "sha256": "b929249a6ec2f673f6063ab68558e41378c1c5b4d994f8627903c5fb52d0c3c0",
+      "original_sha256": "b929249a6ec2f673f6063ab68558e41378c1c5b4d994f8627903c5fb52d0c3c0"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/__init__.py",
+      "bytes": 711,
+      "sha256": "c65c7288c5d258aa85482a0a1b2abe989706080e935243551c4267b118ae1114",
+      "original_sha256": "c65c7288c5d258aa85482a0a1b2abe989706080e935243551c4267b118ae1114"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/arm_collision_geometry.py",
+      "bytes": 4920,
+      "sha256": "6e91d2bb2c5e92f27d020ffa1637fec85671df55630c961338a27c430b7009fb",
+      "original_sha256": "6e91d2bb2c5e92f27d020ffa1637fec85671df55630c961338a27c430b7009fb"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assembly_cell.py",
+      "bytes": 38711,
+      "sha256": "1e004c28bfe24a14293b5a12594a0edd70efd80a04710a8221265d03124efc82",
+      "original_sha256": "1e004c28bfe24a14293b5a12594a0edd70efd80a04710a8221265d03124efc82"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/LongNarrow.mtl",
+      "bytes": 318,
+      "sha256": "80f2a517b7b97d89c74fecb874396a75c01989e41c5579d6b5f6280ac5beceb1",
+      "original_sha256": "80f2a517b7b97d89c74fecb874396a75c01989e41c5579d6b5f6280ac5beceb1"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/LongNarrow.obj",
+      "bytes": 141128,
+      "sha256": "ffd45167c61217e2f9369f8aa6e447c88c0f79913872b335ee6ff4d0a27ec08c",
+      "original_sha256": "ffd45167c61217e2f9369f8aa6e447c88c0f79913872b335ee6ff4d0a27ec08c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/LongNarrow.usd",
+      "bytes": 5176,
+      "sha256": "b86671aed6c3d58e549cfb97addfdfd1ba5dab3f9ee04fcb1c810e4cca88beec",
+      "original_sha256": "b86671aed6c3d58e549cfb97addfdfd1ba5dab3f9ee04fcb1c810e4cca88beec"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/LongNarrow_standalone.usd",
+      "bytes": 78399,
+      "sha256": "8edac65018b743b05d10b5501842b24125ae24d6080903bd4eb894bae1054940",
+      "original_sha256": "8edac65018b743b05d10b5501842b24125ae24d6080903bd4eb894bae1054940"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/Middle.mtl",
+      "bytes": 318,
+      "sha256": "80f2a517b7b97d89c74fecb874396a75c01989e41c5579d6b5f6280ac5beceb1",
+      "original_sha256": "80f2a517b7b97d89c74fecb874396a75c01989e41c5579d6b5f6280ac5beceb1"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/Middle.obj",
+      "bytes": 141120,
+      "sha256": "99398dec94bccbd03db9d070b36f0358373213cb0ae039ef77868acb89b7443d",
+      "original_sha256": "99398dec94bccbd03db9d070b36f0358373213cb0ae039ef77868acb89b7443d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/Middle.usd",
+      "bytes": 5214,
+      "sha256": "a8385c0501eda627b4047cf18d7bf11547e9c63deddfa2b74ae1dca70b4f58c0",
+      "original_sha256": "a8385c0501eda627b4047cf18d7bf11547e9c63deddfa2b74ae1dca70b4f58c0"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/Middle_standalone.usd",
+      "bytes": 78395,
+      "sha256": "9b963bc6f76905af7d398db8d6f312f0c8c943dc3882419e4c9a7fda4f988589",
+      "original_sha256": "9b963bc6f76905af7d398db8d6f312f0c8c943dc3882419e4c9a7fda4f988589"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/NarrowWide.mtl",
+      "bytes": 318,
+      "sha256": "80f2a517b7b97d89c74fecb874396a75c01989e41c5579d6b5f6280ac5beceb1",
+      "original_sha256": "80f2a517b7b97d89c74fecb874396a75c01989e41c5579d6b5f6280ac5beceb1"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/NarrowWide.obj",
+      "bytes": 141124,
+      "sha256": "c7377205bcca06983fc48efe92afa8102a009d28d35faa16b7dbee1ffcf93201",
+      "original_sha256": "c7377205bcca06983fc48efe92afa8102a009d28d35faa16b7dbee1ffcf93201"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/NarrowWide.usd",
+      "bytes": 5175,
+      "sha256": "30470c4b5372800a561f0b140d5e753f74f53d3713774c62067599e147c1c09a",
+      "original_sha256": "30470c4b5372800a561f0b140d5e753f74f53d3713774c62067599e147c1c09a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/NarrowWide_standalone.usd",
+      "bytes": 78399,
+      "sha256": "0b75dfd2a79968a076f43c5476703d5efd12080f6d0a3cadf22f91b7fa642c26",
+      "original_sha256": "0b75dfd2a79968a076f43c5476703d5efd12080f6d0a3cadf22f91b7fa642c26"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/RailButton/RailButton_Button.mtl",
+      "bytes": 118,
+      "sha256": "3e59652f608885cbd5820b5c1431a26fa1e9d92c266b49e97e08987495dfe5ed",
+      "original_sha256": "3e59652f608885cbd5820b5c1431a26fa1e9d92c266b49e97e08987495dfe5ed"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/RailButton/RailButton_Button.obj",
+      "bytes": 18989,
+      "sha256": "2e26cb1485521dac4e3d7d3986c56d98db0f5bf581c4bf2bd8ccc85ce039ce41",
+      "original_sha256": "2e26cb1485521dac4e3d7d3986c56d98db0f5bf581c4bf2bd8ccc85ce039ce41"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/RailButton/RailButton_Button.usd",
+      "bytes": 15135,
+      "sha256": "f09763d2d5866f34bff4aeb033524cd16b4b021636672e0a2bf872837fad6f07",
+      "original_sha256": "f09763d2d5866f34bff4aeb033524cd16b4b021636672e0a2bf872837fad6f07"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/RailButton/RailButton_Frame.mtl",
+      "bytes": 126,
+      "sha256": "2277f7823d606453b592f28856cbd1473c8a0543a968cbce31f470a59b4011fd",
+      "original_sha256": "2277f7823d606453b592f28856cbd1473c8a0543a968cbce31f470a59b4011fd"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/RailButton/RailButton_Frame.obj",
+      "bytes": 17430,
+      "sha256": "761411e1df26c490114eb628eb3754ef0c19d4c0e1d83d2509031a29be2259d8",
+      "original_sha256": "761411e1df26c490114eb628eb3754ef0c19d4c0e1d83d2509031a29be2259d8"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/RailButton/RailButton_Frame.usd",
+      "bytes": 14130,
+      "sha256": "a4ef030cb3e9724eaac7ca1b42647d74743527aa22f9caac995ab96bd9eaf028",
+      "original_sha256": "a4ef030cb3e9724eaac7ca1b42647d74743527aa22f9caac995ab96bd9eaf028"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/RailButton/config.yaml",
+      "bytes": 643,
+      "sha256": "ab3aa16f68cc61da9f011bf49ec485420264e010eb3b265353c3961f442e680a",
+      "original_sha256": "ab3aa16f68cc61da9f011bf49ec485420264e010eb3b265353c3961f442e680a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/Standard.mtl",
+      "bytes": 318,
+      "sha256": "80f2a517b7b97d89c74fecb874396a75c01989e41c5579d6b5f6280ac5beceb1",
+      "original_sha256": "80f2a517b7b97d89c74fecb874396a75c01989e41c5579d6b5f6280ac5beceb1"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/Standard.obj",
+      "bytes": 141369,
+      "sha256": "21685a567c09e484c33586a2ad2b736b050a17520265af9a497e7489abcf9651",
+      "original_sha256": "21685a567c09e484c33586a2ad2b736b050a17520265af9a497e7489abcf9651"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/Standard.usd",
+      "bytes": 5157,
+      "sha256": "4dd5f17def93a5791406d037654bd5368a174b59640a183887eb5f05887cc04e",
+      "original_sha256": "4dd5f17def93a5791406d037654bd5368a174b59640a183887eb5f05887cc04e"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/Standard_standalone.usd",
+      "bytes": 78397,
+      "sha256": "8e097e1ee834e27415179cf52038ab4cfe6568e48bd6579deb2f38907850dcbb",
+      "original_sha256": "8e097e1ee834e27415179cf52038ab4cfe6568e48bd6579deb2f38907850dcbb"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/config.yaml",
+      "bytes": 1401,
+      "sha256": "880289bdd34cf517a18e8ab6f42d82a2383cd255a9956fa617855848d16070fc",
+      "original_sha256": "880289bdd34cf517a18e8ab6f42d82a2383cd255a9956fa617855848d16070fc"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/hybrid_conveyor.usd",
+      "bytes": 6656,
+      "sha256": "7abc06b874ab4dad813f72569116c9e90b3adb3217452aaa52b272b7c481ac4b",
+      "original_sha256": "7abc06b874ab4dad813f72569116c9e90b3adb3217452aaa52b272b7c481ac4b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/hybrid_conveyor_segment.usda",
+      "bytes": 537,
+      "sha256": "96ede45ff33e91f139effd5c5ced2220a3348b5d547031da083d3b531b914912",
+      "original_sha256": "96ede45ff33e91f139effd5c5ced2220a3348b5d547031da083d3b531b914912"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/assets/tmp.usd",
+      "bytes": 75823,
+      "sha256": "986cd1585ed67eef1c064fcbb98752814bc7d8183ef40dc38a45b2e37e12c70c",
+      "original_sha256": "986cd1585ed67eef1c064fcbb98752814bc7d8183ef40dc38a45b2e37e12c70c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/automatic_stage_planning.py",
+      "bytes": 3588,
+      "sha256": "dd91d5d96aa365770c03287703f5f2a61190f1397b53e4926e55cd5ad87238c7",
+      "original_sha256": "dd91d5d96aa365770c03287703f5f2a61190f1397b53e4926e55cd5ad87238c7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/bounded_ik.py",
+      "bytes": 5032,
+      "sha256": "fe11ba3a7e90b60dc49ca4536aa5cf288dba328d9d03010f37e889e8e741b899",
+      "original_sha256": "fe11ba3a7e90b60dc49ca4536aa5cf288dba328d9d03010f37e889e8e741b899"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/configs/train_diffusion_visual_v1.yaml",
+      "bytes": 871,
+      "sha256": "f9c3112435bba4b5188016626e3c4684044d561ec686161bf8878aa15b48bc26",
+      "original_sha256": "f9c3112435bba4b5188016626e3c4684044d561ec686161bf8878aa15b48bc26"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/configs/train_dit_diffusion_visual_v1.yaml",
+      "bytes": 1123,
+      "sha256": "fea29b419dd5a99a75e611698d2c39cc595210576020800abbb300a5c78709af",
+      "original_sha256": "fea29b419dd5a99a75e611698d2c39cc595210576020800abbb300a5c78709af"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/face_image_labels.py",
+      "bytes": 13891,
+      "sha256": "c5d0ae944bcf4e3c4e94b492bd52ae7296b16f5b067d70171aea2c17a151dfaf",
+      "original_sha256": "c5d0ae944bcf4e3c4e94b492bd52ae7296b16f5b067d70171aea2c17a151dfaf"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/face_reasoning.py",
+      "bytes": 33191,
+      "sha256": "1a78bbd722aad0feb66c833ad0f401f13f6271c6d11e23b5a9f5495665d16be6",
+      "original_sha256": "1a78bbd722aad0feb66c833ad0f401f13f6271c6d11e23b5a9f5495665d16be6"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/force_grasp_controller.py",
+      "bytes": 14726,
+      "sha256": "b9ba0ea5579acce1a9d3cd01b29a32ba9608d517c3d3c2c1516f7d6a16d5378e",
+      "original_sha256": "b9ba0ea5579acce1a9d3cd01b29a32ba9608d517c3d3c2c1516f7d6a16d5378e"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/franka_reachability.py",
+      "bytes": 6005,
+      "sha256": "de7b942365eb915b8e419d650fe90a346eae98c577a4ef11293cd898e4d24f41",
+      "original_sha256": "de7b942365eb915b8e419d650fe90a346eae98c577a4ef11293cd898e4d24f41"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/hotkey_utils.py",
+      "bytes": 2011,
+      "sha256": "010db3905c0000d7690584063f29aba9a34ca34318336032d69d7ca3099d0797",
+      "original_sha256": "010db3905c0000d7690584063f29aba9a34ca34318336032d69d7ca3099d0797"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/hybrid_factory_env_cfg.py",
+      "bytes": 56682,
+      "sha256": "45d62d8b94c41b1696db9a4441875fa7e3706e45a57f07f08cee97d399feca4b",
+      "original_sha256": "45d62d8b94c41b1696db9a4441875fa7e3706e45a57f07f08cee97d399feca4b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/jacobian_frames.py",
+      "bytes": 503,
+      "sha256": "8d7b71607c0ccf56199563062fa5e6f2b66911b51f069f5a2b3ea54e935897b2",
+      "original_sha256": "8d7b71607c0ccf56199563062fa5e6f2b66911b51f069f5a2b3ea54e935897b2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/joint_approach_path.py",
+      "bytes": 10716,
+      "sha256": "c4e5bb0aeb66a20124ee802d1dfd15d6b1f93ae9a5c028df176bbb8d26e016f0",
+      "original_sha256": "c4e5bb0aeb66a20124ee802d1dfd15d6b1f93ae9a5c028df176bbb8d26e016f0"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/joint_hold_action.py",
+      "bytes": 1107,
+      "sha256": "967731484b13483f40a84dd6cc8e7910de22a77de7dda1cf6a8a19813d6fece9",
+      "original_sha256": "967731484b13483f40a84dd6cc8e7910de22a77de7dda1cf6a8a19813d6fece9"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/pad_cartesian_action.py",
+      "bytes": 4190,
+      "sha256": "233caf0882ebe8dad76e5a4ede9f7fd3b76676bf9a7a124a48903095f3dd6ff8",
+      "original_sha256": "233caf0882ebe8dad76e5a4ede9f7fd3b76676bf9a7a124a48903095f3dd6ff8"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/pad_motion.py",
+      "bytes": 715,
+      "sha256": "659aa3c76c5bbbde1887f105218771e1631b7dfc5ad80f803435f3448bbe188f",
+      "original_sha256": "659aa3c76c5bbbde1887f105218771e1631b7dfc5ad80f803435f3448bbe188f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/physical_grasp_geometry.py",
+      "bytes": 1977,
+      "sha256": "1baa27d57c1f7accfd7091fc6ac498634ef137b0556c4c0b3df5205ac37f70ca",
+      "original_sha256": "1baa27d57c1f7accfd7091fc6ac498634ef137b0556c4c0b3df5205ac37f70ca"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/precontact_joint_guidance.py",
+      "bytes": 4410,
+      "sha256": "05dbcfe3ae245c02daf9ea65f568a55c9c3f338e9ca201ed3923568088e8b9c4",
+      "original_sha256": "05dbcfe3ae245c02daf9ea65f568a55c9c3f338e9ca201ed3923568088e8b9c4"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/rail_alignment_planner.py",
+      "bytes": 6177,
+      "sha256": "c0c544d409aba41d0eb19db775e0bc556648d330e744ae3c68245747f18badd9",
+      "original_sha256": "c0c544d409aba41d0eb19db775e0bc556648d330e744ae3c68245747f18badd9"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/stage_path_profile.py",
+      "bytes": 5220,
+      "sha256": "d98b85478cf2b7db5fdefbcf70b254df7b8d7a340fae73098fae70557db67a76",
+      "original_sha256": "d98b85478cf2b7db5fdefbcf70b254df7b8d7a340fae73098fae70557db67a76"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/tools/convert_flip_demos_to_lerobot.py",
+      "bytes": 8628,
+      "sha256": "efeb720304ebcd6ba61cf51b3633f49595885b9b9de3199e0f0f034aeca81cbd",
+      "original_sha256": "efeb720304ebcd6ba61cf51b3633f49595885b9b9de3199e0f0f034aeca81cbd"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/FlipBoxes_v2/usd_joint_chain.py",
+      "bytes": 6397,
+      "sha256": "085a3d37f97942d7227f747944c1c70aab67cacd1257eda7f034efc608682c84",
+      "original_sha256": "085a3d37f97942d7227f747944c1c70aab67cacd1257eda7f034efc608682c84"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/__init__.py",
+      "bytes": 728,
+      "sha256": "8eb22c57839b7dc53efeb920cf3eee41d4f7e8e6b3206bebbfd7b17944750e74",
+      "original_sha256": "8eb22c57839b7dc53efeb920cf3eee41d4f7e8e6b3206bebbfd7b17944750e74"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assembly_cell.py",
+      "bytes": 37595,
+      "sha256": "e9216c14352f73b6ad488c8b1ca8c86e11e39ac57f31f940cb50dbf8dfef8106",
+      "original_sha256": "e9216c14352f73b6ad488c8b1ca8c86e11e39ac57f31f940cb50dbf8dfef8106"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Chair/TriangleChair_Frame.mtl",
+      "bytes": 109,
+      "sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7",
+      "original_sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Chair/TriangleChair_Frame.obj",
+      "bytes": 29469,
+      "sha256": "e36ba444a19bba8ce9e47ac9e74e3354020d7cdc5081593b27a7506efcbf3d9b",
+      "original_sha256": "e36ba444a19bba8ce9e47ac9e74e3354020d7cdc5081593b27a7506efcbf3d9b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Chair/TriangleChair_Frame.usd",
+      "bytes": 19714,
+      "sha256": "03ec8844103918489006aa31bf82aa5f60c4184b38c2c5ccf7604c82ace32fdb",
+      "original_sha256": "03ec8844103918489006aa31bf82aa5f60c4184b38c2c5ccf7604c82ace32fdb"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Chair/TriangleChair_Leg.mtl",
+      "bytes": 109,
+      "sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7",
+      "original_sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Chair/TriangleChair_Leg.obj",
+      "bytes": 12770,
+      "sha256": "c1ed48981c68cd617124e23fa5875c0a2b70e7096c8c28453bef6f0960faf8d3",
+      "original_sha256": "c1ed48981c68cd617124e23fa5875c0a2b70e7096c8c28453bef6f0960faf8d3"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Chair/TriangleChair_Leg.usd",
+      "bytes": 11576,
+      "sha256": "549b7cee6ddf1ce6f9539f1a52741cd9dc2ff7093422e1af3682aa880852ffa2",
+      "original_sha256": "549b7cee6ddf1ce6f9539f1a52741cd9dc2ff7093422e1af3682aa880852ffa2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Desk/Desk_Frame.mtl",
+      "bytes": 109,
+      "sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7",
+      "original_sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Desk/Desk_Frame.obj",
+      "bytes": 136457,
+      "sha256": "9d92e8fec90cf1e869d830db13ebacb9a1252af9373a64fcaeb960a131c9ae18",
+      "original_sha256": "9d92e8fec90cf1e869d830db13ebacb9a1252af9373a64fcaeb960a131c9ae18"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Desk/Desk_Frame.usd",
+      "bytes": 102771,
+      "sha256": "1f1cc9195ca15db4aeee7c95f0241f293a3fa7a2405ef5b5a52e1f76c86357f4",
+      "original_sha256": "1f1cc9195ca15db4aeee7c95f0241f293a3fa7a2405ef5b5a52e1f76c86357f4"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Desk/Desk_Leg.mtl",
+      "bytes": 109,
+      "sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7",
+      "original_sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Desk/Desk_Leg.obj",
+      "bytes": 2250,
+      "sha256": "e88143a20aec5c968ff805c4cfb1a6f1f9d87376577a0a12ee01c37130e163f2",
+      "original_sha256": "e88143a20aec5c968ff805c4cfb1a6f1f9d87376577a0a12ee01c37130e163f2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Desk/Desk_Leg.usd",
+      "bytes": 4470,
+      "sha256": "5e77e479be8e2de5d2bcaee85510636ec8d529537323e4dfe6653778f041d773",
+      "original_sha256": "5e77e479be8e2de5d2bcaee85510636ec8d529537323e4dfe6653778f041d773"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Hanger/HangerFrame.mtl",
+      "bytes": 109,
+      "sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7",
+      "original_sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Hanger/HangerFrame.obj",
+      "bytes": 17276,
+      "sha256": "f03c02ecd0114db94a3d7a7c19fb1acb804222f0b8ef5f6aa1da4accd91e256b",
+      "original_sha256": "f03c02ecd0114db94a3d7a7c19fb1acb804222f0b8ef5f6aa1da4accd91e256b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Hanger/HangerFrame.usd",
+      "bytes": 11666,
+      "sha256": "fcea9572cd81c5b784e566ba1bafe38095568405305058704d99818d429e036d",
+      "original_sha256": "fcea9572cd81c5b784e566ba1bafe38095568405305058704d99818d429e036d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Hanger/HangerPart.mtl",
+      "bytes": 109,
+      "sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7",
+      "original_sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Hanger/HangerPart.obj",
+      "bytes": 2285,
+      "sha256": "5d22f5bf86968f684df7a5810a3c8d76d3fad8e47cea1ee6c061cd3ecbba2234",
+      "original_sha256": "5d22f5bf86968f684df7a5810a3c8d76d3fad8e47cea1ee6c061cd3ecbba2234"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/Hanger/HangerPart.usd",
+      "bytes": 4477,
+      "sha256": "9811657b026dec189cd49050d7f139ee269708696494d73c6696307688afe5e6",
+      "original_sha256": "9811657b026dec189cd49050d7f139ee269708696494d73c6696307688afe5e6"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/RailButton/RailButton_Button.mtl",
+      "bytes": 118,
+      "sha256": "3e59652f608885cbd5820b5c1431a26fa1e9d92c266b49e97e08987495dfe5ed",
+      "original_sha256": "3e59652f608885cbd5820b5c1431a26fa1e9d92c266b49e97e08987495dfe5ed"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/RailButton/RailButton_Button.obj",
+      "bytes": 18989,
+      "sha256": "2e26cb1485521dac4e3d7d3986c56d98db0f5bf581c4bf2bd8ccc85ce039ce41",
+      "original_sha256": "2e26cb1485521dac4e3d7d3986c56d98db0f5bf581c4bf2bd8ccc85ce039ce41"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/RailButton/RailButton_Button.usd",
+      "bytes": 14765,
+      "sha256": "c5f56c95c5700d7473c28d6b670271bc177de2def2a7aa4892e56f629046d44a",
+      "original_sha256": "c5f56c95c5700d7473c28d6b670271bc177de2def2a7aa4892e56f629046d44a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/RailButton/RailButton_Frame.mtl",
+      "bytes": 126,
+      "sha256": "2277f7823d606453b592f28856cbd1473c8a0543a968cbce31f470a59b4011fd",
+      "original_sha256": "2277f7823d606453b592f28856cbd1473c8a0543a968cbce31f470a59b4011fd"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/RailButton/RailButton_Frame.obj",
+      "bytes": 17430,
+      "sha256": "761411e1df26c490114eb628eb3754ef0c19d4c0e1d83d2509031a29be2259d8",
+      "original_sha256": "761411e1df26c490114eb628eb3754ef0c19d4c0e1d83d2509031a29be2259d8"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/RailButton/RailButton_Frame.usd",
+      "bytes": 13761,
+      "sha256": "301ad156a3b0df7d5d69e7d621bdc932470dd5ae1d4b8bdf48b3d2d50f53db50",
+      "original_sha256": "301ad156a3b0df7d5d69e7d621bdc932470dd5ae1d4b8bdf48b3d2d50f53db50"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/hybrid_conveyor.usd",
+      "bytes": 6656,
+      "sha256": "7abc06b874ab4dad813f72569116c9e90b3adb3217452aaa52b272b7c481ac4b",
+      "original_sha256": "7abc06b874ab4dad813f72569116c9e90b3adb3217452aaa52b272b7c481ac4b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/assets/hybrid_conveyor_segment.usda",
+      "bytes": 537,
+      "sha256": "96ede45ff33e91f139effd5c5ced2220a3348b5d547031da083d3b531b914912",
+      "original_sha256": "96ede45ff33e91f139effd5c5ced2220a3348b5d547031da083d3b531b914912"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Eash_Desk_v3/hybrid_factory_env_cfg.py",
+      "bytes": 67000,
+      "sha256": "36f3474df6f7db87be2f09ced169021b2bbd97e7e5bb1fdf6125a251b21494ac",
+      "original_sha256": "36f3474df6f7db87be2f09ced169021b2bbd97e7e5bb1fdf6125a251b21494ac"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/__init__.py",
+      "bytes": 465,
+      "sha256": "3c5034bb20d3d534af51c5c142c8a2e66c660a238931753d463d4090102656f5",
+      "original_sha256": "3c5034bb20d3d534af51c5c142c8a2e66c660a238931753d463d4090102656f5"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assembly_cell.py",
+      "bytes": 37595,
+      "sha256": "e9216c14352f73b6ad488c8b1ca8c86e11e39ac57f31f940cb50dbf8dfef8106",
+      "original_sha256": "e9216c14352f73b6ad488c8b1ca8c86e11e39ac57f31f940cb50dbf8dfef8106"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Chair/TriangleChair_Frame.mtl",
+      "bytes": 109,
+      "sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7",
+      "original_sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Chair/TriangleChair_Frame.obj",
+      "bytes": 29469,
+      "sha256": "e36ba444a19bba8ce9e47ac9e74e3354020d7cdc5081593b27a7506efcbf3d9b",
+      "original_sha256": "e36ba444a19bba8ce9e47ac9e74e3354020d7cdc5081593b27a7506efcbf3d9b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Chair/TriangleChair_Frame.usd",
+      "bytes": 19714,
+      "sha256": "03ec8844103918489006aa31bf82aa5f60c4184b38c2c5ccf7604c82ace32fdb",
+      "original_sha256": "03ec8844103918489006aa31bf82aa5f60c4184b38c2c5ccf7604c82ace32fdb"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Chair/TriangleChair_Leg.mtl",
+      "bytes": 109,
+      "sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7",
+      "original_sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Chair/TriangleChair_Leg.obj",
+      "bytes": 12770,
+      "sha256": "c1ed48981c68cd617124e23fa5875c0a2b70e7096c8c28453bef6f0960faf8d3",
+      "original_sha256": "c1ed48981c68cd617124e23fa5875c0a2b70e7096c8c28453bef6f0960faf8d3"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Chair/TriangleChair_Leg.usd",
+      "bytes": 11576,
+      "sha256": "549b7cee6ddf1ce6f9539f1a52741cd9dc2ff7093422e1af3682aa880852ffa2",
+      "original_sha256": "549b7cee6ddf1ce6f9539f1a52741cd9dc2ff7093422e1af3682aa880852ffa2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Desk/Desk_Frame.mtl",
+      "bytes": 109,
+      "sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7",
+      "original_sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Desk/Desk_Frame.obj",
+      "bytes": 174493,
+      "sha256": "c4bf7e319286ae01c556f71791835e00147834427b4b81ff904c3493120168a6",
+      "original_sha256": "c4bf7e319286ae01c556f71791835e00147834427b4b81ff904c3493120168a6"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Desk/Desk_Frame.usd",
+      "bytes": 124304,
+      "sha256": "6764652ff76da367aa366451b83a61f5cad5a917dbd81114a85f4f3066e1250f",
+      "original_sha256": "6764652ff76da367aa366451b83a61f5cad5a917dbd81114a85f4f3066e1250f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Desk/Desk_Leg.mtl",
+      "bytes": 109,
+      "sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7",
+      "original_sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Desk/Desk_Leg.obj",
+      "bytes": 18427,
+      "sha256": "a80d803376a00013315cb4b36c936ebb4beb189f35bff05184f84bc623d9b942",
+      "original_sha256": "a80d803376a00013315cb4b36c936ebb4beb189f35bff05184f84bc623d9b942"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Desk/Desk_Leg.usd",
+      "bytes": 16370,
+      "sha256": "0a7b3da41657b36e098d40c4c4506700c17f57285ff8a7de65f5c55366de5cd1",
+      "original_sha256": "0a7b3da41657b36e098d40c4c4506700c17f57285ff8a7de65f5c55366de5cd1"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Hanger/HangerFrame.mtl",
+      "bytes": 109,
+      "sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7",
+      "original_sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Hanger/HangerFrame.obj",
+      "bytes": 17276,
+      "sha256": "f03c02ecd0114db94a3d7a7c19fb1acb804222f0b8ef5f6aa1da4accd91e256b",
+      "original_sha256": "f03c02ecd0114db94a3d7a7c19fb1acb804222f0b8ef5f6aa1da4accd91e256b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Hanger/HangerFrame.usd",
+      "bytes": 11666,
+      "sha256": "fcea9572cd81c5b784e566ba1bafe38095568405305058704d99818d429e036d",
+      "original_sha256": "fcea9572cd81c5b784e566ba1bafe38095568405305058704d99818d429e036d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Hanger/HangerPart.mtl",
+      "bytes": 109,
+      "sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7",
+      "original_sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Hanger/HangerPart.obj",
+      "bytes": 2285,
+      "sha256": "5d22f5bf86968f684df7a5810a3c8d76d3fad8e47cea1ee6c061cd3ecbba2234",
+      "original_sha256": "5d22f5bf86968f684df7a5810a3c8d76d3fad8e47cea1ee6c061cd3ecbba2234"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/Hanger/HangerPart.usd",
+      "bytes": 4477,
+      "sha256": "9811657b026dec189cd49050d7f139ee269708696494d73c6696307688afe5e6",
+      "original_sha256": "9811657b026dec189cd49050d7f139ee269708696494d73c6696307688afe5e6"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/RailButton/RailButton_Button.mtl",
+      "bytes": 118,
+      "sha256": "3e59652f608885cbd5820b5c1431a26fa1e9d92c266b49e97e08987495dfe5ed",
+      "original_sha256": "3e59652f608885cbd5820b5c1431a26fa1e9d92c266b49e97e08987495dfe5ed"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/RailButton/RailButton_Button.obj",
+      "bytes": 18989,
+      "sha256": "2e26cb1485521dac4e3d7d3986c56d98db0f5bf581c4bf2bd8ccc85ce039ce41",
+      "original_sha256": "2e26cb1485521dac4e3d7d3986c56d98db0f5bf581c4bf2bd8ccc85ce039ce41"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/RailButton/RailButton_Button.usd",
+      "bytes": 14765,
+      "sha256": "c5f56c95c5700d7473c28d6b670271bc177de2def2a7aa4892e56f629046d44a",
+      "original_sha256": "c5f56c95c5700d7473c28d6b670271bc177de2def2a7aa4892e56f629046d44a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/RailButton/RailButton_Frame.mtl",
+      "bytes": 126,
+      "sha256": "2277f7823d606453b592f28856cbd1473c8a0543a968cbce31f470a59b4011fd",
+      "original_sha256": "2277f7823d606453b592f28856cbd1473c8a0543a968cbce31f470a59b4011fd"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/RailButton/RailButton_Frame.obj",
+      "bytes": 17430,
+      "sha256": "761411e1df26c490114eb628eb3754ef0c19d4c0e1d83d2509031a29be2259d8",
+      "original_sha256": "761411e1df26c490114eb628eb3754ef0c19d4c0e1d83d2509031a29be2259d8"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/RailButton/RailButton_Frame.usd",
+      "bytes": 13761,
+      "sha256": "301ad156a3b0df7d5d69e7d621bdc932470dd5ae1d4b8bdf48b3d2d50f53db50",
+      "original_sha256": "301ad156a3b0df7d5d69e7d621bdc932470dd5ae1d4b8bdf48b3d2d50f53db50"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/hybrid_conveyor.usd",
+      "bytes": 6656,
+      "sha256": "7abc06b874ab4dad813f72569116c9e90b3adb3217452aaa52b272b7c481ac4b",
+      "original_sha256": "7abc06b874ab4dad813f72569116c9e90b3adb3217452aaa52b272b7c481ac4b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/assets/hybrid_conveyor_segment.usda",
+      "bytes": 537,
+      "sha256": "96ede45ff33e91f139effd5c5ced2220a3348b5d547031da083d3b531b914912",
+      "original_sha256": "96ede45ff33e91f139effd5c5ced2220a3348b5d547031da083d3b531b914912"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/PegInHole_Middle_Chair_v1/hybrid_factory_env_cfg.py",
+      "bytes": 72160,
+      "sha256": "5769215213c6c882db0fa86ee8ceaaec8eb5d50d1d1ce69b1891c1e92fd08a31",
+      "original_sha256": "5769215213c6c882db0fa86ee8ceaaec8eb5d50d1d1ce69b1891c1e92fd08a31"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/__init__.py",
+      "bytes": 714,
+      "sha256": "433cd453598658df863f74e7fcb92483ee49917cf522d97184912dfd44a16773",
+      "original_sha256": "433cd453598658df863f74e7fcb92483ee49917cf522d97184912dfd44a16773"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assembly_cell.py",
+      "bytes": 37595,
+      "sha256": "e9216c14352f73b6ad488c8b1ca8c86e11e39ac57f31f940cb50dbf8dfef8106",
+      "original_sha256": "e9216c14352f73b6ad488c8b1ca8c86e11e39ac57f31f940cb50dbf8dfef8106"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Ball/Ball.mtl",
+      "bytes": 119,
+      "sha256": "32519a97dd9e38cc22ce94c6691f08500f70b02f20e118343cc1df3d91d35f6a",
+      "original_sha256": "32519a97dd9e38cc22ce94c6691f08500f70b02f20e118343cc1df3d91d35f6a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Ball/Ball.obj",
+      "bytes": 120588,
+      "sha256": "b3f5acff53e239afa5b6f3d1350e692a8b67844b225348f2e0c74ee6d9458347",
+      "original_sha256": "b3f5acff53e239afa5b6f3d1350e692a8b67844b225348f2e0c74ee6d9458347"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Ball/Ball.usd",
+      "bytes": 95242,
+      "sha256": "beacb137ef35df7c5bb9e73169072155d7d68b160835aab14eecea035523131e",
+      "original_sha256": "beacb137ef35df7c5bb9e73169072155d7d68b160835aab14eecea035523131e"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Ball/BlueBall.usd",
+      "bytes": 95432,
+      "sha256": "0475b27e81983d81dbca3ca1eb6593cf888fb0979e43d84f895d4d468b37e2c5",
+      "original_sha256": "0475b27e81983d81dbca3ca1eb6593cf888fb0979e43d84f895d4d468b37e2c5"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Ball/RedBall.usd",
+      "bytes": 95489,
+      "sha256": "b52198af9978843ef78bb6c68e94d525438ce02639de886e318e30a01ea8bfba",
+      "original_sha256": "b52198af9978843ef78bb6c68e94d525438ce02639de886e318e30a01ea8bfba"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Ball/config.yaml",
+      "bytes": 607,
+      "sha256": "8b931734fd06edf03fb1d5f29e30316e70e33048e3f5ef25d9405fa640e4c0c3",
+      "original_sha256": "8b931734fd06edf03fb1d5f29e30316e70e33048e3f5ef25d9405fa640e4c0c3"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Basket/Basket.mtl",
+      "bytes": 109,
+      "sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7",
+      "original_sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Basket/Basket.obj",
+      "bytes": 4521,
+      "sha256": "13a5ea017b34d8bb89dbd522413f864307ad16026934bd3b3fca085053a43271",
+      "original_sha256": "13a5ea017b34d8bb89dbd522413f864307ad16026934bd3b3fca085053a43271"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Basket/Basket.usd",
+      "bytes": 5907,
+      "sha256": "c0f4ca2f66f5f52072ec7463eeaeb2ffa8ea61f97fa4899b23bc10d0b1f6d961",
+      "original_sha256": "c0f4ca2f66f5f52072ec7463eeaeb2ffa8ea61f97fa4899b23bc10d0b1f6d961"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Basket/config.yaml",
+      "bytes": 615,
+      "sha256": "24edc8d323650e279f6dc44d6ed2505d27dc7c07308e4aef273fb8f336abafe4",
+      "original_sha256": "24edc8d323650e279f6dc44d6ed2505d27dc7c07308e4aef273fb8f336abafe4"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Box/Cover.mtl",
+      "bytes": 109,
+      "sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7",
+      "original_sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Box/Cover.obj",
+      "bytes": 4524,
+      "sha256": "3655eaf8319f1e2e6e677c80877d2c7f6f2e7e7e56c1b6132f5b3302c5e03afe",
+      "original_sha256": "3655eaf8319f1e2e6e677c80877d2c7f6f2e7e7e56c1b6132f5b3302c5e03afe"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Box/Cover.usd",
+      "bytes": 5907,
+      "sha256": "18a548cb3e8293181f1214ccb4c486a3ddc06da0c42e3bc89f3c2c45ac816290",
+      "original_sha256": "18a548cb3e8293181f1214ccb4c486a3ddc06da0c42e3bc89f3c2c45ac816290"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Box/OpenBox.mtl",
+      "bytes": 109,
+      "sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7",
+      "original_sha256": "c0a7b451b489a0ebbc9bd75f0dc39027c622014fb22f72960c7ddf3f3ff7b4d7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Box/OpenBox.obj",
+      "bytes": 6764,
+      "sha256": "2c0346b93ce637c3169e333fbab7b3756b4fc4b4ea7e3b4f7d8eac9d33e17519",
+      "original_sha256": "2c0346b93ce637c3169e333fbab7b3756b4fc4b4ea7e3b4f7d8eac9d33e17519"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Box/OpenBox.usd",
+      "bytes": 7023,
+      "sha256": "06f24619d37e77dc69fe3a0ad62155502ad069b6c978444737191dbba2b8c966",
+      "original_sha256": "06f24619d37e77dc69fe3a0ad62155502ad069b6c978444737191dbba2b8c966"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/Box/config.yaml",
+      "bytes": 611,
+      "sha256": "d7c22434cc96c368ac0be226ce361a9facdf29154acfcf033e85023359fe26b0",
+      "original_sha256": "d7c22434cc96c368ac0be226ce361a9facdf29154acfcf033e85023359fe26b0"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/RailButton/RailButton_Button.mtl",
+      "bytes": 118,
+      "sha256": "3e59652f608885cbd5820b5c1431a26fa1e9d92c266b49e97e08987495dfe5ed",
+      "original_sha256": "3e59652f608885cbd5820b5c1431a26fa1e9d92c266b49e97e08987495dfe5ed"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/RailButton/RailButton_Button.obj",
+      "bytes": 18989,
+      "sha256": "2e26cb1485521dac4e3d7d3986c56d98db0f5bf581c4bf2bd8ccc85ce039ce41",
+      "original_sha256": "2e26cb1485521dac4e3d7d3986c56d98db0f5bf581c4bf2bd8ccc85ce039ce41"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/RailButton/RailButton_Button.usd",
+      "bytes": 15135,
+      "sha256": "f09763d2d5866f34bff4aeb033524cd16b4b021636672e0a2bf872837fad6f07",
+      "original_sha256": "f09763d2d5866f34bff4aeb033524cd16b4b021636672e0a2bf872837fad6f07"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/RailButton/RailButton_Frame.mtl",
+      "bytes": 126,
+      "sha256": "2277f7823d606453b592f28856cbd1473c8a0543a968cbce31f470a59b4011fd",
+      "original_sha256": "2277f7823d606453b592f28856cbd1473c8a0543a968cbce31f470a59b4011fd"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/RailButton/RailButton_Frame.obj",
+      "bytes": 17430,
+      "sha256": "761411e1df26c490114eb628eb3754ef0c19d4c0e1d83d2509031a29be2259d8",
+      "original_sha256": "761411e1df26c490114eb628eb3754ef0c19d4c0e1d83d2509031a29be2259d8"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/RailButton/RailButton_Frame.usd",
+      "bytes": 14130,
+      "sha256": "a4ef030cb3e9724eaac7ca1b42647d74743527aa22f9caac995ab96bd9eaf028",
+      "original_sha256": "a4ef030cb3e9724eaac7ca1b42647d74743527aa22f9caac995ab96bd9eaf028"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/RailButton/config.yaml",
+      "bytes": 643,
+      "sha256": "ab3aa16f68cc61da9f011bf49ec485420264e010eb3b265353c3961f442e680a",
+      "original_sha256": "ab3aa16f68cc61da9f011bf49ec485420264e010eb3b265353c3961f442e680a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/hybrid_conveyor.usd",
+      "bytes": 6656,
+      "sha256": "7abc06b874ab4dad813f72569116c9e90b3adb3217452aaa52b272b7c481ac4b",
+      "original_sha256": "7abc06b874ab4dad813f72569116c9e90b3adb3217452aaa52b272b7c481ac4b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/assets/hybrid_conveyor_segment.usda",
+      "bytes": 537,
+      "sha256": "96ede45ff33e91f139effd5c5ced2220a3348b5d547031da083d3b531b914912",
+      "original_sha256": "96ede45ff33e91f139effd5c5ced2220a3348b5d547031da083d3b531b914912"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/TakingBalls/hybrid_factory_env_cfg.py",
+      "bytes": 56850,
+      "sha256": "7cfb5ad41f106c1baa02e45d159004bef487cc7aa75cebfc5dc97cc225f0256a",
+      "original_sha256": "7cfb5ad41f106c1baa02e45d159004bef487cc7aa75cebfc5dc97cc225f0256a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/__init__.py",
+      "bytes": 88,
+      "sha256": "bd4f383434a192a27e0d9fc0d213c3d1247ae0f2468cdea58df6f08438331baf",
+      "original_sha256": "bd4f383434a192a27e0d9fc0d213c3d1247ae0f2468cdea58df6f08438331baf"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/asset_conversion.py",
+      "bytes": 6466,
+      "sha256": "82ff1d9998179af2a3b0f3880a1f13b6b793a073141ea43c813b8e2a6bd9f2e3",
+      "original_sha256": "82ff1d9998179af2a3b0f3880a1f13b6b793a073141ea43c813b8e2a6bd9f2e3"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/audit_raw_episode.py",
+      "bytes": 11878,
+      "sha256": "a74bdf292ea0c068d8a2f3df7c22d61af019f3fc3f9bdae107f0d60c2b0963b9",
+      "original_sha256": "a74bdf292ea0c068d8a2f3df7c22d61af019f3fc3f9bdae107f0d60c2b0963b9"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/build_ee_replay_gate.py",
+      "bytes": 2830,
+      "sha256": "23c53c0e0b50a6c2a47c8583048a7749d17ccf500a6ea59457667dc2bb3b26be",
+      "original_sha256": "23c53c0e0b50a6c2a47c8583048a7749d17ccf500a6ea59457667dc2bb3b26be"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/checkpoint_storage.py",
+      "bytes": 6557,
+      "sha256": "9dedae308cee3f51b275e329b34258cc54854b9c48fb220d1cb5dbb494b4f8ba",
+      "original_sha256": "9dedae308cee3f51b275e329b34258cc54854b9c48fb220d1cb5dbb494b4f8ba"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/checkpoint_validation.py",
+      "bytes": 14963,
+      "sha256": "f19a672aa659554341ea2000ace05027e1710bd27444d0c5204ad1162b698db3",
+      "original_sha256": "f19a672aa659554341ea2000ace05027e1710bd27444d0c5204ad1162b698db3"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/collect_and_train.py",
+      "bytes": 38055,
+      "sha256": "729d9b4598a610570ec0105045988a758a39bbe0425b5f3fea69ac2ba17eae90",
+      "original_sha256": "7c7d27fa1ca0ba06d64e5d5de7baf41c8e5d5db994274b47f443cde9559c4584"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/convert_dataset.py",
+      "bytes": 25511,
+      "sha256": "87027992af9badb2f4ea081635a9c3bb59e237fca81e39a08e699043a047d174",
+      "original_sha256": "87027992af9badb2f4ea081635a9c3bb59e237fca81e39a08e699043a047d174"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/coordinated_env_cfg.py",
+      "bytes": 9968,
+      "sha256": "2233d9daf6755ebcb705097e7537b1f19901d34f10f7bb62f967f8d86a571c1c",
+      "original_sha256": "2233d9daf6755ebcb705097e7537b1f19901d34f10f7bb62f967f8d86a571c1c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/corner_teacher.py",
+      "bytes": 9219,
+      "sha256": "4c729c2324556a0ba0877817e7fc78114a7acc6ba186bd1db88cd1e0d7238e3b",
+      "original_sha256": "4c729c2324556a0ba0877817e7fc78114a7acc6ba186bd1db88cd1e0d7238e3b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/data_config.py",
+      "bytes": 3856,
+      "sha256": "78c0b3d2b731a7ef9ca465cb17ca205d5686f60f267e9845136f318c30eec3e1",
+      "original_sha256": "78c0b3d2b731a7ef9ca465cb17ca205d5686f60f267e9845136f318c30eec3e1"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/dataset_contract.py",
+      "bytes": 7220,
+      "sha256": "4d9b0db390b6ea8c68fc0d0bb3e3f6ebf7e8303335ac0547bbfea0e5f022de95",
+      "original_sha256": "4d9b0db390b6ea8c68fc0d0bb3e3f6ebf7e8303335ac0547bbfea0e5f022de95"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/diagnose_rectangle_corners.py",
+      "bytes": 5339,
+      "sha256": "7c7cdf558a0e3658c82592cb1ebdf00a4bf2d0bf166c336e40a1507c910f7027",
+      "original_sha256": "7c7cdf558a0e3658c82592cb1ebdf00a4bf2d0bf166c336e40a1507c910f7027"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/done_data_config.py",
+      "bytes": 5829,
+      "sha256": "90173a3d525b2c27ed73ef05ec0e1589bcd09932d694992ad38d55e61d9883f1",
+      "original_sha256": "90173a3d525b2c27ed73ef05ec0e1589bcd09932d694992ad38d55e61d9883f1"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/done_head_model.py",
+      "bytes": 18479,
+      "sha256": "805a216d1e88686b9a2fd0745dc473d802ee7cf5af1cc984855c683a27b59f55",
+      "original_sha256": "805a216d1e88686b9a2fd0745dc473d802ee7cf5af1cc984855c683a27b59f55"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/ee_delta.py",
+      "bytes": 7219,
+      "sha256": "c7f9bce46ca1cb1a1e943dbd4f268a066dfca659c6076867d06bf306d6a83c6d",
+      "original_sha256": "c7f9bce46ca1cb1a1e943dbd4f268a066dfca659c6076867d06bf306d6a83c6d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/epoch_queue.py",
+      "bytes": 1330,
+      "sha256": "dfdb8cfe10b2d925ec127d590ec78b698f7a525749f3e3e1fe20fe2c1fe841ec",
+      "original_sha256": "dfdb8cfe10b2d925ec127d590ec78b698f7a525749f3e3e1fe20fe2c1fe841ec"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/epoch_results.py",
+      "bytes": 6171,
+      "sha256": "e005885a029507f0eaadb17cf47f06b8a52e60659fe70016e666dc3b20cac0b3",
+      "original_sha256": "e005885a029507f0eaadb17cf47f06b8a52e60659fe70016e666dc3b20cac0b3"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/evaluate_assembly_closeup.py",
+      "bytes": 4453,
+      "sha256": "9749c4acefdcef9a8d4380816ee42f29d7de9c6745bf8e7afcf1187f08adcd76",
+      "original_sha256": "9749c4acefdcef9a8d4380816ee42f29d7de9c6745bf8e7afcf1187f08adcd76"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/evaluate_epoch.py",
+      "bytes": 12457,
+      "sha256": "d865a57a7a4fd4c9f73a5f54135ff5c8e823c15d140dc8a9824cee21a2c91fb7",
+      "original_sha256": "d865a57a7a4fd4c9f73a5f54135ff5c8e823c15d140dc8a9824cee21a2c91fb7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/evaluate_final_crops.py",
+      "bytes": 6191,
+      "sha256": "36eac93af5d7aae2f498788714f33cc276644bce599c885149cbfcdef85627bf",
+      "original_sha256": "36eac93af5d7aae2f498788714f33cc276644bce599c885149cbfcdef85627bf"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/evaluate_qwen_checkpoints.py",
+      "bytes": 10920,
+      "sha256": "940f15b9333bd0bf6965100eda3727b6f926078d869902a7c9c2964c8be3ad03",
+      "original_sha256": "940f15b9333bd0bf6965100eda3727b6f926078d869902a7c9c2964c8be3ad03"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/experiment_split.py",
+      "bytes": 2068,
+      "sha256": "50dda533673ad5c656520186e8349c2cc11996bc6b4213bd2f8552b1f40061b9",
+      "original_sha256": "50dda533673ad5c656520186e8349c2cc11996bc6b4213bd2f8552b1f40061b9"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/final_coordinator.py",
+      "bytes": 13786,
+      "sha256": "5e5281f80bc67d6cc7739b6302e7c61b4f6f5decd44b1b6197632e3b33233e24",
+      "original_sha256": "5e5281f80bc67d6cc7739b6302e7c61b4f6f5decd44b1b6197632e3b33233e24"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/four_agent_policy.py",
+      "bytes": 6840,
+      "sha256": "2911ef51ef678b46156a9431f3d168ecb0774fbcefa61b19e1568d87441e9e83",
+      "original_sha256": "2911ef51ef678b46156a9431f3d168ecb0774fbcefa61b19e1568d87441e9e83"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/handoff_coordinator.py",
+      "bytes": 12565,
+      "sha256": "7a9dffb3f30476cd5b9c802e02ac7ac53e7dddabec1e1f66cff6c8f6e136a795",
+      "original_sha256": "7a9dffb3f30476cd5b9c802e02ac7ac53e7dddabec1e1f66cff6c8f6e136a795"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/motion_evaluation.py",
+      "bytes": 18841,
+      "sha256": "98b2019204757f285e580b16592eca9d873f33d95e937da9dc48668d4d3c2d79",
+      "original_sha256": "98b2019204757f285e580b16592eca9d873f33d95e937da9dc48668d4d3c2d79"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/object_references.py",
+      "bytes": 11486,
+      "sha256": "fba02fbc78b1b53407f9ab8b912d05b47bb056501a7a2645bb8e47f7d5451990",
+      "original_sha256": "fba02fbc78b1b53407f9ab8b912d05b47bb056501a7a2645bb8e47f7d5451990"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/paths.py",
+      "bytes": 2501,
+      "sha256": "7637bbbf4acc20cb3d0d985fcdc89bc0334c14f115ef6ecf23b8532dc0d6cc6d",
+      "original_sha256": "f3631e1944a46c568dae76c661da20e641a29ae9be8da579206092995481f4c2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/phase_diagnostics.py",
+      "bytes": 44987,
+      "sha256": "7b3a0b930f565a5b626b357b112860d1f91ba7101e028802e3a92632913a2d71",
+      "original_sha256": "7b3a0b930f565a5b626b357b112860d1f91ba7101e028802e3a92632913a2d71"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/physical_teacher.py",
+      "bytes": 184258,
+      "sha256": "65d9e206de405999993e45423d35e218ebbd9df561e9294b61dc32726fb49fc3",
+      "original_sha256": "65d9e206de405999993e45423d35e218ebbd9df561e9294b61dc32726fb49fc3"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/prepare_ee_experiment.py",
+      "bytes": 7639,
+      "sha256": "ff70ced219eeef53f96a45a7a71eda2ceafc87ad0e67ede3d6297806f8a88387",
+      "original_sha256": "ff70ced219eeef53f96a45a7a71eda2ceafc87ad0e67ede3d6297806f8a88387"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/prepare_ee_replay.py",
+      "bytes": 3243,
+      "sha256": "87b97b91ec2b769df4b841c1bcc93a34e895166d6c030c1612a18fb4af7cbac7",
+      "original_sha256": "87b97b91ec2b769df4b841c1bcc93a34e895166d6c030c1612a18fb4af7cbac7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/prepare_native_ee_replay.py",
+      "bytes": 2560,
+      "sha256": "9bdf5d03ae2a6e00a6aa29dd930f69d34893f24acfc90e07d4a8b14996abebb6",
+      "original_sha256": "9bdf5d03ae2a6e00a6aa29dd930f69d34893f24acfc90e07d4a8b14996abebb6"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/qwen_coordinator.py",
+      "bytes": 10619,
+      "sha256": "9321444c988cf6f0ab7d96292457549f02af2e665d827eeabbced7640158aa30",
+      "original_sha256": "9321444c988cf6f0ab7d96292457549f02af2e665d827eeabbced7640158aa30"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/qwen_dataset.py",
+      "bytes": 15679,
+      "sha256": "696e321a6f4372717d2cb38eecb7c2d9b73536d08f3727c890563cabeb156638",
+      "original_sha256": "696e321a6f4372717d2cb38eecb7c2d9b73536d08f3727c890563cabeb156638"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/qwen_train_bootstrap.py",
+      "bytes": 3600,
+      "sha256": "280768b2b811d2f25732f06742bc0aa917311981ce4c43725871500911b3dc5f",
+      "original_sha256": "280768b2b811d2f25732f06742bc0aa917311981ce4c43725871500911b3dc5f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/raw_recorder.py",
+      "bytes": 7596,
+      "sha256": "1eca8ffa5794b1adcff21af1c8537594b8b083fe4ca934034506d4c6992cc5c2",
+      "original_sha256": "1eca8ffa5794b1adcff21af1c8537594b8b083fe4ca934034506d4c6992cc5c2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/replay_coordinator.py",
+      "bytes": 7827,
+      "sha256": "62577e60992f795c3465ca2590a84526b938656d4eb8be9badba37e5e4000a4f",
+      "original_sha256": "62577e60992f795c3465ca2590a84526b938656d4eb8be9badba37e5e4000a4f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/serve.py",
+      "bytes": 2723,
+      "sha256": "d0b20a56a15c1af569c1e64b8ccae42256420eec00306c470b77a1e4bb5b859f",
+      "original_sha256": "d0b20a56a15c1af569c1e64b8ccae42256420eec00306c470b77a1e4bb5b859f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/serve_qwen.py",
+      "bytes": 6778,
+      "sha256": "2e3e4eb3472323a92b446733179dfc03ba52d4520487a3fc5a8100d3cbdfcbd2",
+      "original_sha256": "2e3e4eb3472323a92b446733179dfc03ba52d4520487a3fc5a8100d3cbdfcbd2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/smoke_checkpoint.py",
+      "bytes": 8522,
+      "sha256": "5b01e4a20ef4224ddb7db2c96500049047062d4d7c9354fa4f6f185d0a30389d",
+      "original_sha256": "5b01e4a20ef4224ddb7db2c96500049047062d4d7c9354fa4f6f185d0a30389d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/task_contract.py",
+      "bytes": 7532,
+      "sha256": "019db31dbbca38fa9690b0cd128afbbccbd01f3ccac94abf502ce5a24f476a23",
+      "original_sha256": "019db31dbbca38fa9690b0cd128afbbccbd01f3ccac94abf502ce5a24f476a23"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/teacher_contacts.py",
+      "bytes": 13331,
+      "sha256": "397c85c4d7b982d5a33186c1e6973f482f907dd254f8d5b45214ef3567fb9b82",
+      "original_sha256": "397c85c4d7b982d5a33186c1e6973f482f907dd254f8d5b45214ef3567fb9b82"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/teacher_kinematics.py",
+      "bytes": 11420,
+      "sha256": "d2fc6fc7da29821558e1f6bf1f42168b96f2cfb61bc9128fa06094fe74d424de",
+      "original_sha256": "d2fc6fc7da29821558e1f6bf1f42168b96f2cfb61bc9128fa06094fe74d424de"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/test_phase_diagnostics.py",
+      "bytes": 7864,
+      "sha256": "2806168ca3323c54de7944c5d369baf6d695cb49ab7586443539d3c6a9cc09a8",
+      "original_sha256": "2806168ca3323c54de7944c5d369baf6d695cb49ab7586443539d3c6a9cc09a8"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/train.py",
+      "bytes": 3699,
+      "sha256": "9e9f871879d578216d523d75588deb4dfaa3a389e1e929cce05e38aa50c4a618",
+      "original_sha256": "9e9f871879d578216d523d75588deb4dfaa3a389e1e929cce05e38aa50c4a618"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/train_collected.py",
+      "bytes": 19640,
+      "sha256": "6f090174620d6f676af0858f4c4a264a1a7a79946e2dd95db590cbf6d55ea419",
+      "original_sha256": "6f090174620d6f676af0858f4c4a264a1a7a79946e2dd95db590cbf6d55ea419"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/train_epochs.py",
+      "bytes": 26435,
+      "sha256": "9cc596866e1dbbc015361410ee8ee5086fda6641ff220d2491d0cd193c664041",
+      "original_sha256": "9cc596866e1dbbc015361410ee8ee5086fda6641ff220d2491d0cd193c664041"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/train_qwen_adapter.py",
+      "bytes": 7091,
+      "sha256": "6ca57ff2fcdd619ec47d688c70ca1e6a8aaad8a1d1ad05e6f1ee63876935cb48",
+      "original_sha256": "d24dccc29ad1391f1bc1d0792d7c3f370e2ff119e5140d4c5414bc72a7ef6c41"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/training_handoff.py",
+      "bytes": 11268,
+      "sha256": "e405001be11835829358fb76e315587ed4b38d930ff8043e865b3561d4fc6bbb",
+      "original_sha256": "e405001be11835829358fb76e315587ed4b38d930ff8043e865b3561d4fc6bbb"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/triangle_wall_balance.py",
+      "bytes": 3621,
+      "sha256": "745a86686dbac3dbb825b4ef5ae16f2629a3c92af1c9801c77a0a395e97fbe82",
+      "original_sha256": "745a86686dbac3dbb825b4ef5ae16f2629a3c92af1c9801c77a0a395e97fbe82"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/video_reader.py",
+      "bytes": 2272,
+      "sha256": "ea3954f4eb42b2f61bf7bc085bb525857aa090928c3a7e0d8c1996fec6cca108",
+      "original_sha256": "ea3954f4eb42b2f61bf7bc085bb525857aa090928c3a7e0d8c1996fec6cca108"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/wall_cover_teacher.py",
+      "bytes": 16018,
+      "sha256": "659e006536403d180c636fc9c543ec7e8495fed6013ec1eab7ad2ef824b82f78",
+      "original_sha256": "659e006536403d180c636fc9c543ec7e8495fed6013ec1eab7ad2ef824b82f78"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/__init__.py",
+      "bytes": 249,
+      "sha256": "28285e57a967af471d4a11269391f35e1ce2472816aaaa075711f1157f206f7d",
+      "original_sha256": "28285e57a967af471d4a11269391f35e1ce2472816aaaa075711f1157f206f7d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/a100_paths.py",
+      "bytes": 2237,
+      "sha256": "6cfcff8933e7ccdbdaa13526eb3790cc84714f5b093a39284c5baa0f9008a0f7",
+      "original_sha256": "d11c3eaf453a4946df408abb98e3cce266b5fb0d0e8cfa3309646ca8ea3a04dc"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/a100_pi.py",
+      "bytes": 9361,
+      "sha256": "11972d79b8d520920543618ec9d0ad5940bd8794c3d756cfecf78e8b08735edd",
+      "original_sha256": "11972d79b8d520920543618ec9d0ad5940bd8794c3d756cfecf78e8b08735edd"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/add_staged_approach_details.py",
+      "bytes": 3810,
+      "sha256": "eb47ab6a6382e3a9ce1be6feebd6246112a8671d13413ba7f736bceea7c07d3d",
+      "original_sha256": "eb47ab6a6382e3a9ce1be6feebd6246112a8671d13413ba7f736bceea7c07d3d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/agent_contract.py",
+      "bytes": 7904,
+      "sha256": "3e371050f88001cbd1d44e85e6d5da66014e38d9316f6212483f548c005988f9",
+      "original_sha256": "3e371050f88001cbd1d44e85e6d5da66014e38d9316f6212483f548c005988f9"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/aggregate_final_ablation.py",
+      "bytes": 6217,
+      "sha256": "717a849a650cbee1a38cd2842074423305ff49bd7391b36aba6e265f31c66503",
+      "original_sha256": "717a849a650cbee1a38cd2842074423305ff49bd7391b36aba6e265f31c66503"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/audit_reasoning_dataset.py",
+      "bytes": 38600,
+      "sha256": "f8201be038c5a5f8423fd67da64d65942c8c920eefa2e0651bab6ab03ac621c7",
+      "original_sha256": "f8201be038c5a5f8423fd67da64d65942c8c920eefa2e0651bab6ab03ac621c7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/communication_contract.py",
+      "bytes": 19986,
+      "sha256": "29ac78ca4a46bc99437b65c9161a8083b93fde0cfc21cc51f0362b3ca641c72d",
+      "original_sha256": "29ac78ca4a46bc99437b65c9161a8083b93fde0cfc21cc51f0362b3ca641c72d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/communication_data_config.py",
+      "bytes": 10850,
+      "sha256": "fe582a419c10c3afe6b201bc89a7149cf1381dea2505c096408f621c081a0816",
+      "original_sha256": "fe582a419c10c3afe6b201bc89a7149cf1381dea2505c096408f621c081a0816"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/completion_training_geometry.py",
+      "bytes": 2667,
+      "sha256": "6f6edc1104b01690bb95f3e32b2e139cf365a74af4a23df857bb2bfdfcdc0068",
+      "original_sha256": "6f6edc1104b01690bb95f3e32b2e139cf365a74af4a23df857bb2bfdfcdc0068"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/completion_vlm_input.py",
+      "bytes": 2313,
+      "sha256": "53fc50a5aa7ac2387e3562cae3dafe2ed3d29da4b31343835d3125430e7590c5",
+      "original_sha256": "53fc50a5aa7ac2387e3562cae3dafe2ed3d29da4b31343835d3125430e7590c5"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/convert_coordinator_vlm_to_qwen.py",
+      "bytes": 19090,
+      "sha256": "3259d1d08b3bfc348cc9f7fbd1f5f7934c274ee3a4129cd1b3ea536acf953ed5",
+      "original_sha256": "3259d1d08b3bfc348cc9f7fbd1f5f7934c274ee3a4129cd1b3ea536acf953ed5"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/convert_dual_agent_dataset.py",
+      "bytes": 41268,
+      "sha256": "0b43184d892fdca72506e5f59b8ad59206ad2167918e04679e914d299533538e",
+      "original_sha256": "0b43184d892fdca72506e5f59b8ad59206ad2167918e04679e914d299533538e"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/coordinator_image_preprocessing.py",
+      "bytes": 4618,
+      "sha256": "d8709bcca9395044580311f4e1330c62fefe0648611eba58ebd78cfe3e3dc180",
+      "original_sha256": "d8709bcca9395044580311f4e1330c62fefe0648611eba58ebd78cfe3e3dc180"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/dual_groot_communication_policy.py",
+      "bytes": 11849,
+      "sha256": "5324ddd714495189e105940ed6b72e5d98e0d16b13020a5d5b8649abae5e55fc",
+      "original_sha256": "5324ddd714495189e105940ed6b72e5d98e0d16b13020a5d5b8649abae5e55fc"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/dual_groot_policy.py",
+      "bytes": 11797,
+      "sha256": "695ebd7e00da6a1ef7b6d0fdfce923ecdaa2e23025f8e6fe7e2383f849a26ea2",
+      "original_sha256": "695ebd7e00da6a1ef7b6d0fdfce923ecdaa2e23025f8e6fe7e2383f849a26ea2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/dual_pi_joint_policy.py",
+      "bytes": 922,
+      "sha256": "7ba275140d046a468ff82603e15e81593a70d80d13db9dfba1ece1beba191cf4",
+      "original_sha256": "7ba275140d046a468ff82603e15e81593a70d80d13db9dfba1ece1beba191cf4"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/epoch_evaluation_gate.py",
+      "bytes": 2342,
+      "sha256": "01a34ed5379218417afabf79f5422ed9d84dcd84bd1c8249110f73b0474b037c",
+      "original_sha256": "01a34ed5379218417afabf79f5422ed9d84dcd84bd1c8249110f73b0474b037c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/evaluate_belt_qwen_development.py",
+      "bytes": 3352,
+      "sha256": "9278c6c142b30b1907d76e2a44018b192f2b6b4b35f0ace421d4d663249c6b60",
+      "original_sha256": "9278c6c142b30b1907d76e2a44018b192f2b6b4b35f0ace421d4d663249c6b60"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/evaluate_completion_vlm_replay.py",
+      "bytes": 4090,
+      "sha256": "90a2335790260174356e6a6b7786c6efaf23d2a8adf13e3572a636e7a59aad9b",
+      "original_sha256": "90a2335790260174356e6a6b7786c6efaf23d2a8adf13e3572a636e7a59aad9b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/evaluate_coordinator_vlm_heldout_approach.py",
+      "bytes": 10078,
+      "sha256": "da22e8df99ebb06637f2d74fcb42550266afdb12eafbd5bf903a78f7b4ec1fe7",
+      "original_sha256": "da22e8df99ebb06637f2d74fcb42550266afdb12eafbd5bf903a78f7b4ec1fe7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/evaluate_coordinator_vlm_qwen.py",
+      "bytes": 14219,
+      "sha256": "a661162ec6fda636f7a9e91235ea683c5893e839e610b88a45e8c98ad6648878",
+      "original_sha256": "a661162ec6fda636f7a9e91235ea683c5893e839e610b88a45e8c98ad6648878"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/evaluate_coordinator_vlm_qwen_fewshot.py",
+      "bytes": 18604,
+      "sha256": "9488c6cd90fa217d5e21954cb3eb7045d839eb1b719a3382e74e19d36a349635",
+      "original_sha256": "9488c6cd90fa217d5e21954cb3eb7045d839eb1b719a3382e74e19d36a349635"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/evaluate_coordinator_vlm_qwen_fewshot_heldout_approach.py",
+      "bytes": 13343,
+      "sha256": "a1d4bedb9007ff1a2338bd85c54ccc52ea601853adf806feda6d0781dc9fbbba",
+      "original_sha256": "a1d4bedb9007ff1a2338bd85c54ccc52ea601853adf806feda6d0781dc9fbbba"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/evaluate_coordinator_vlm_raw_holdout.py",
+      "bytes": 20288,
+      "sha256": "03e69cdf150a3367a94d9b4be7cb8793e560dead774de0d50fc198492433d5d5",
+      "original_sha256": "03e69cdf150a3367a94d9b4be7cb8793e560dead774de0d50fc198492433d5d5"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/evaluate_paired_epoch.py",
+      "bytes": 22758,
+      "sha256": "d7d0cb025a3f0d3af786332bcd741c4aa79453c584330c5d79b050af69e2a85f",
+      "original_sha256": "d7d0cb025a3f0d3af786332bcd741c4aa79453c584330c5d79b050af69e2a85f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/evaluate_physical_groot_longer_training.py",
+      "bytes": 3815,
+      "sha256": "897402d0bdbff8ed78c0c843fa237eab4d788ee20d60d4523da1e944970e70ea",
+      "original_sha256": "897402d0bdbff8ed78c0c843fa237eab4d788ee20d60d4523da1e944970e70ea"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/evaluate_quality40.py",
+      "bytes": 58005,
+      "sha256": "24a433356ad9221db4bcb158ded6a855222f0d4e23e1defd101c873e6b24ea07",
+      "original_sha256": "8a74026d1d026826763536c767d13dee4d47a2bacf3fbf00c5b56a47dc797aee"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/evaluate_staged_expert_pose_grid.py",
+      "bytes": 18687,
+      "sha256": "5a439ba64a09d1e791b0847bb74f366934f3529e4cd96c0be762267822cd16a5",
+      "original_sha256": "5a439ba64a09d1e791b0847bb74f366934f3529e4cd96c0be762267822cd16a5"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/export_coordinator_vlm_dataset.py",
+      "bytes": 13233,
+      "sha256": "26f936b768368de520e8a61f982832d484037b2c1387f284e49a409dea2c6ca7",
+      "original_sha256": "26f936b768368de520e8a61f982832d484037b2c1387f284e49a409dea2c6ca7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/export_initial_visual_coordinator.py",
+      "bytes": 10047,
+      "sha256": "f327a0fbeee7bee7299907519d0082661e48f4ebc894df847bd1d50e02e09694",
+      "original_sha256": "f327a0fbeee7bee7299907519d0082661e48f4ebc894df847bd1d50e02e09694"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/export_staged_coordinator_dataset.py",
+      "bytes": 12859,
+      "sha256": "e93f2e346cf451de389df19b2f25e50c472565fab87667efad86e1560db52a74",
+      "original_sha256": "e93f2e346cf451de389df19b2f25e50c472565fab87667efad86e1560db52a74"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/external_vlm_planner.py",
+      "bytes": 29918,
+      "sha256": "6053621900d9af3ffb9c3ebd1900d92bd8689c61891b115214d6bfb4b66eb22c",
+      "original_sha256": "6053621900d9af3ffb9c3ebd1900d92bd8689c61891b115214d6bfb4b66eb22c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/flipboxes_data_config.py",
+      "bytes": 4376,
+      "sha256": "47f3daf3c70df1cd9f2257f117c0739edfb00abe739d37fc1bc659017066819f",
+      "original_sha256": "47f3daf3c70df1cd9f2257f117c0739edfb00abe739d37fc1bc659017066819f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/joint_action_contract.py",
+      "bytes": 3297,
+      "sha256": "677b6f013d150c7e6520c4e0b2afb942019e1e239e6bd18295f0feb650a2cb54",
+      "original_sha256": "677b6f013d150c7e6520c4e0b2afb942019e1e239e6bd18295f0feb650a2cb54"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/label_face_assignments.py",
+      "bytes": 6499,
+      "sha256": "a77a5db8a6b855e1adaa4368b6fa4c7e50d4e2cb1cb3e284e040f7d7c754ff98",
+      "original_sha256": "a77a5db8a6b855e1adaa4368b6fa4c7e50d4e2cb1cb3e284e040f7d7c754ff98"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/merge_belt_coordinator_training.py",
+      "bytes": 5334,
+      "sha256": "b1b49c63b849677144c393f668628ffa4014ba6b9189ed2aa55b57077e9133ff",
+      "original_sha256": "b1b49c63b849677144c393f668628ffa4014ba6b9189ed2aa55b57077e9133ff"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/prepare_a100_dataset.py",
+      "bytes": 14197,
+      "sha256": "712e6c7df96e615a7c1b7e5f002d498709869abaab7318ab49c6245974c88c7d",
+      "original_sha256": "712e6c7df96e615a7c1b7e5f002d498709869abaab7318ab49c6245974c88c7d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/prepare_collected40_coordinator.py",
+      "bytes": 6612,
+      "sha256": "5c7d0b34270a968b3c518fb37ed35048d4c1aec571d94b88549d8c1207a5318e",
+      "original_sha256": "5c7d0b34270a968b3c518fb37ed35048d4c1aec571d94b88549d8c1207a5318e"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/prepare_collected40_dataset.py",
+      "bytes": 6975,
+      "sha256": "3c7f47accc4be80156025995e0c60a1839bea93f1fd8d0d151ef3e15453e753b",
+      "original_sha256": "3c7f47accc4be80156025995e0c60a1839bea93f1fd8d0d151ef3e15453e753b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/prepare_joint_delta_pilot.py",
+      "bytes": 6492,
+      "sha256": "03e937b89df90b940d01594fcdcd67022340852ae6610087ba3e1ac4fdfe6aa9",
+      "original_sha256": "03e937b89df90b940d01594fcdcd67022340852ae6610087ba3e1ac4fdfe6aa9"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/qwen_balanced_sampling.py",
+      "bytes": 2885,
+      "sha256": "24f4f64561d0fa26171bc0a1efd5c26c74dc313b817019a32adfd4d726524105",
+      "original_sha256": "24f4f64561d0fa26171bc0a1efd5c26c74dc313b817019a32adfd4d726524105"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/qwen_vlm_train_bootstrap.py",
+      "bytes": 4185,
+      "sha256": "0f94d381ea8e0c0907918d0578d2b0db00b0d933d4091d5a90490e161cfba86a",
+      "original_sha256": "0f94d381ea8e0c0907918d0578d2b0db00b0d933d4091d5a90490e161cfba86a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/ready_head_model.py",
+      "bytes": 12732,
+      "sha256": "b7f2eba0f16396d1bd4f7e2f4b7c8551007b8741744e11a8e587b4e12dc412b7",
+      "original_sha256": "b7f2eba0f16396d1bd4f7e2f4b7c8551007b8741744e11a8e587b4e12dc412b7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/run_physical_groot_pilot.py",
+      "bytes": 10999,
+      "sha256": "6a32fc6fbeff264528949b110a0d98856de789aa3949551513bf2cb8ae8fef01",
+      "original_sha256": "97a562a954ab49a9de812fe2599dca8016e84aa2e462a0f386190e86fa559f9f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/serve_a100_pi.py",
+      "bytes": 6081,
+      "sha256": "c58657f192e19bd7448f6e8960e1b5261037e0bdd695ccf3fa415866ea81f97f",
+      "original_sha256": "c58657f192e19bd7448f6e8960e1b5261037e0bdd695ccf3fa415866ea81f97f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/serve_coordinator_vlm_qwen.py",
+      "bytes": 30803,
+      "sha256": "b0f2681e42d08c6f2d8ad86163658950c944aec8bc72e69305032438b14fce73",
+      "original_sha256": "b0f2681e42d08c6f2d8ad86163658950c944aec8bc72e69305032438b14fce73"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/serve_final_ablation_replicas.py",
+      "bytes": 6191,
+      "sha256": "662d820580d9974d69b6cae0c961d5a30e5b7302d45b1e96c3a903e2445d0633",
+      "original_sha256": "662d820580d9974d69b6cae0c961d5a30e5b7302d45b1e96c3a903e2445d0633"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/serve_paired_epoch.py",
+      "bytes": 6481,
+      "sha256": "80cafd86dc5502e200391537bebcab242f63983b768d8d97d96f6bb4458d3faa",
+      "original_sha256": "80cafd86dc5502e200391537bebcab242f63983b768d8d97d96f6bb4458d3faa"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/serve_staged_consistency_router.py",
+      "bytes": 4918,
+      "sha256": "f2c17549690c183ce1f31a6b0bb4faf999ab4deafd7a1622ee3d1ebc8b1ab1d4",
+      "original_sha256": "f2c17549690c183ce1f31a6b0bb4faf999ab4deafd7a1622ee3d1ebc8b1ab1d4"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/staged_approach_input.py",
+      "bytes": 3801,
+      "sha256": "26f10afc0fc4cde969d21490f4fcdfbe25a4a4be268a09eb031ba87818de299c",
+      "original_sha256": "26f10afc0fc4cde969d21490f4fcdfbe25a4a4be268a09eb031ba87818de299c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/staged_coordination.py",
+      "bytes": 16604,
+      "sha256": "759179b9d6ba0224f84adce3c65f6d2f35a991653e58b53352b4cc37fc3598b8",
+      "original_sha256": "759179b9d6ba0224f84adce3c65f6d2f35a991653e58b53352b4cc37fc3598b8"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/staged_policy_coordinator.py",
+      "bytes": 6962,
+      "sha256": "b2bbde754bb6e1f909f7abd210b292dd5d4533b1d774f916611e7868babfa82a",
+      "original_sha256": "b2bbde754bb6e1f909f7abd210b292dd5d4533b1d774f916611e7868babfa82a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/staged_policy_execution.py",
+      "bytes": 17431,
+      "sha256": "4d11b2abe03e7b6730bf5d63add13b950e840cf12bd1f8b0b2d58ca03c448a57",
+      "original_sha256": "4d11b2abe03e7b6730bf5d63add13b950e840cf12bd1f8b0b2d58ca03c448a57"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/staged_vlm_contract.py",
+      "bytes": 10180,
+      "sha256": "16fd6bd6b980c0f475164f3033fd4eb92695dcb48592b7f2571cda1b1517c014",
+      "original_sha256": "16fd6bd6b980c0f475164f3033fd4eb92695dcb48592b7f2571cda1b1517c014"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/summarize_physical_groot_comparisons.py",
+      "bytes": 6883,
+      "sha256": "2238b4f5dc54d107d80e9d775445a5aad54b4ab9320bdf72d93ba5e4a0fbed7b",
+      "original_sha256": "2238b4f5dc54d107d80e9d775445a5aad54b4ab9320bdf72d93ba5e4a0fbed7b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/train_a100_groot.py",
+      "bytes": 9931,
+      "sha256": "8076d9cdde57d74a759fc85ca2f2d8e0427e0fde07d0075561d75a611b20b69b",
+      "original_sha256": "8076d9cdde57d74a759fc85ca2f2d8e0427e0fde07d0075561d75a611b20b69b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/train_a100_pi.py",
+      "bytes": 6609,
+      "sha256": "9aecd75bd7659d2010fcd172b1e7be57debaee770ea60656098c94f27a0ef11f",
+      "original_sha256": "9aecd75bd7659d2010fcd172b1e7be57debaee770ea60656098c94f27a0ef11f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/train_coordinator_vlm_qwen.py",
+      "bytes": 25592,
+      "sha256": "db8ac7ba353a897cc392a3a9cf29a1c331aea97d6090cc237b2390dbc588c9a9",
+      "original_sha256": "a94d0fb9ea2ffc322d16ea5077d0d9b80ef47cc65c4c1a48523969dba173f617"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/train_ready_head_bootstrap.py",
+      "bytes": 2480,
+      "sha256": "76c74df92da3c78622f63b08ab8881b242ccbbad318ec9c6b96aab5414db50b8",
+      "original_sha256": "a561f51319ff9e13818869391a7018a94b40ca269564d1eda80e6cd0d1698028"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Easy_Desk_v3/__init__.py",
+      "bytes": 68,
+      "sha256": "d2436e006f93ef76397d29c9c5c03278799ad2da56ea586548c3443c0eee25c8",
+      "original_sha256": "d2436e006f93ef76397d29c9c5c03278799ad2da56ea586548c3443c0eee25c8"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Easy_Desk_v3/ablation_contract.py",
+      "bytes": 1668,
+      "sha256": "40088696c485b0ea2cda99ddd9e65e9b893b4651c7d9dfbda957b2a101442576",
+      "original_sha256": "40088696c485b0ea2cda99ddd9e65e9b893b4651c7d9dfbda957b2a101442576"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Easy_Desk_v3/convert_dataset.py",
+      "bytes": 23772,
+      "sha256": "437c8be99cccc737e855173235317908df85d5d5bbe24d9ccd7517085142f916",
+      "original_sha256": "437c8be99cccc737e855173235317908df85d5d5bbe24d9ccd7517085142f916"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Easy_Desk_v3/coordinated_env_cfg.py",
+      "bytes": 22008,
+      "sha256": "f98d366cef09b4376de481f8e7d10d89420e060022416176a24bd88c9d9ba779",
+      "original_sha256": "f98d366cef09b4376de481f8e7d10d89420e060022416176a24bd88c9d9ba779"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Easy_Desk_v3/data_config.py",
+      "bytes": 6811,
+      "sha256": "cd9843eef12231fa7cd3e20a1dde6e60285c5b84f56e5174a39b1c94fcb033e5",
+      "original_sha256": "cd9843eef12231fa7cd3e20a1dde6e60285c5b84f56e5174a39b1c94fcb033e5"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Easy_Desk_v3/export_vlm_dataset.py",
+      "bytes": 9904,
+      "sha256": "04a620f74c2e894ce77da211ed1a38f86c43553eb6bb8d0f71b0d5f98161a69c",
+      "original_sha256": "04a620f74c2e894ce77da211ed1a38f86c43553eb6bb8d0f71b0d5f98161a69c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Easy_Desk_v3/qwen_vlm_train_bootstrap.py",
+      "bytes": 6905,
+      "sha256": "4c9864cd0d83c04a1b3c2629c2cfcaa6e45f421d14355d428970793f4cd4de5d",
+      "original_sha256": "4c9864cd0d83c04a1b3c2629c2cfcaa6e45f421d14355d428970793f4cd4de5d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Easy_Desk_v3/raw_recorder.py",
+      "bytes": 7033,
+      "sha256": "7658a2249f69fd469c179be8094d0ad5d24bfa27572d508c402445f09081f114",
+      "original_sha256": "7658a2249f69fd469c179be8094d0ad5d24bfa27572d508c402445f09081f114"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Easy_Desk_v3/ready_head_model.py",
+      "bytes": 8987,
+      "sha256": "79f067129daa1f198e9bb43178f5c43b264f1e1c71091b5cf056d2f1d5c2d202",
+      "original_sha256": "79f067129daa1f198e9bb43178f5c43b264f1e1c71091b5cf056d2f1d5c2d202"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Easy_Desk_v3/task_contract.py",
+      "bytes": 15638,
+      "sha256": "6a63856cc1ca238036339fa1e0392f7f9e76df57477149c52957918651d7ae4f",
+      "original_sha256": "6a63856cc1ca238036339fa1e0392f7f9e76df57477149c52957918651d7ae4f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Easy_Desk_v3/train_qwen_adapter.py",
+      "bytes": 6527,
+      "sha256": "41b069a4108b1c1efaf05cebbc7db8949e0b9a4d726f9b02bb444872b460fa98",
+      "original_sha256": "41b069a4108b1c1efaf05cebbc7db8949e0b9a4d726f9b02bb444872b460fa98"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Easy_Desk_v3/train_ready_head_bootstrap.py",
+      "bytes": 1803,
+      "sha256": "36b9a106e0f9e79d026faef98698bb1c78c374c53fda69be7a92de5d2f2cdd16",
+      "original_sha256": "d013a9c7b6612cee90ff59958bfac5eb3b0539561a065307c51981c4eeed6eef"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Easy_Desk_v3/vlm_contract.py",
+      "bytes": 6192,
+      "sha256": "7836026e95b14a30188f352440aa7211284f96d691c6ecbb908cbe58fe962c8c",
+      "original_sha256": "7836026e95b14a30188f352440aa7211284f96d691c6ecbb908cbe58fe962c8c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/__init__.py",
+      "bytes": 72,
+      "sha256": "4f8c9b1be930a4de98cce12863f79978e505c026094c259bb44e26f5eafe5ba7",
+      "original_sha256": "4f8c9b1be930a4de98cce12863f79978e505c026094c259bb44e26f5eafe5ba7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/a100_paths.py",
+      "bytes": 2237,
+      "sha256": "6cfcff8933e7ccdbdaa13526eb3790cc84714f5b093a39284c5baa0f9008a0f7",
+      "original_sha256": "6e3a1aabc515f1714f6d8bb935122001c469c519554699f0ff29bfaad4ab4c7e"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/anchor_sampling.py",
+      "bytes": 4569,
+      "sha256": "327bbd8cd94576629adf517024c6efb91506f7204959472c442622da5376f7e8",
+      "original_sha256": "327bbd8cd94576629adf517024c6efb91506f7204959472c442622da5376f7e8"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/assignment_code.py",
+      "bytes": 2608,
+      "sha256": "6ed44be95f4492b2c2c9fdc34bff4953ab7c574c3e61dd409f9d05da81b5090e",
+      "original_sha256": "6ed44be95f4492b2c2c9fdc34bff4953ab7c574c3e61dd409f9d05da81b5090e"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/build_four_global_vlm_dataset_v7.py",
+      "bytes": 8616,
+      "sha256": "2a1b0a559171b18a598e7bad16da26e6ee8dfddc6bc95e9a46a85522f91e6588",
+      "original_sha256": "2a1b0a559171b18a598e7bad16da26e6ee8dfddc6bc95e9a46a85522f91e6588"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/coordinated_env_cfg.py",
+      "bytes": 21193,
+      "sha256": "4cea65fc72c095f6a784e38c1b6e5dbb4fc0fa04e567378a97f1ea0243369236",
+      "original_sha256": "4cea65fc72c095f6a784e38c1b6e5dbb4fc0fa04e567378a97f1ea0243369236"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/data_config.py",
+      "bytes": 5921,
+      "sha256": "a3ec2dc5ae56698e14fc8bf4d594ab9660f62d663e061935934c666d4009a57a",
+      "original_sha256": "a3ec2dc5ae56698e14fc8bf4d594ab9660f62d663e061935934c666d4009a57a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/data_config_ready_done6.py",
+      "bytes": 4765,
+      "sha256": "709629e7cc75b753642ee63b2be19d6777b7bbdefeb2290c88ab457976e27989",
+      "original_sha256": "709629e7cc75b753642ee63b2be19d6777b7bbdefeb2290c88ab457976e27989"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/data_config_ready_done6_anchor10.py",
+      "bytes": 317,
+      "sha256": "d056e1c2f156d877b89123cdb182f02933f11bb4f6e81fa02a77fad5e46dc05d",
+      "original_sha256": "d056e1c2f156d877b89123cdb182f02933f11bb4f6e81fa02a77fad5e46dc05d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/decision_token.py",
+      "bytes": 3628,
+      "sha256": "d37133cf253511f5e41c7e949e810a5fbd4b25f36396ea72e310e1390eb93b67",
+      "original_sha256": "d37133cf253511f5e41c7e949e810a5fbd4b25f36396ea72e310e1390eb93b67"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/discrete_head_model.py",
+      "bytes": 9579,
+      "sha256": "ef5f7922c48a54d30addaa2aefe266be5f798cb202d0f784f84d270f27a42c95",
+      "original_sha256": "ef5f7922c48a54d30addaa2aefe266be5f798cb202d0f784f84d270f27a42c95"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/discrete_supervision.py",
+      "bytes": 6829,
+      "sha256": "6a76e61a28bb4426470eb00e067905b60ae00f664b9fc8772974a989676b8981",
+      "original_sha256": "6a76e61a28bb4426470eb00e067905b60ae00f664b9fc8772974a989676b8981"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/evaluate_qwen_adapter.py",
+      "bytes": 18466,
+      "sha256": "be612bffcf46b5f4f23300e760580b82e54d59722ec6ac806d6c153e6e19ab91",
+      "original_sha256": "be612bffcf46b5f4f23300e760580b82e54d59722ec6ac806d6c153e6e19ab91"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/mesh_geometry.py",
+      "bytes": 5482,
+      "sha256": "3e6241350d27be505f9380bd6b725563415bab82014ed0e1944ceab529ec0884",
+      "original_sha256": "3e6241350d27be505f9380bd6b725563415bab82014ed0e1944ceab529ec0884"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/multi_agent_pi05_policy.py",
+      "bytes": 6489,
+      "sha256": "e2c9361c6e802fe4ac8e0c867944ef1938e410f47c3fba34c631db57a85efdaf",
+      "original_sha256": "e2c9361c6e802fe4ac8e0c867944ef1938e410f47c3fba34c631db57a85efdaf"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/multi_agent_policy.py",
+      "bytes": 10668,
+      "sha256": "f4cf84b50a2bdc338943622060a9899a5e74a5ba31e418bec0a1a487f9fcefbb",
+      "original_sha256": "f4cf84b50a2bdc338943622060a9899a5e74a5ba31e418bec0a1a487f9fcefbb"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/pi05_dataset.py",
+      "bytes": 15389,
+      "sha256": "2cdac09101556b7babb052b4e2ae2b5541a5ff64ce43e8bab529b7336d80dcf4",
+      "original_sha256": "2cdac09101556b7babb052b4e2ae2b5541a5ff64ce43e8bab529b7336d80dcf4"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/pi05_dataset_ready_done6.py",
+      "bytes": 9906,
+      "sha256": "468c5b62fbc0cadc60d6e48504c3a2d17e953c8c8122987991cecf033420d3f9",
+      "original_sha256": "468c5b62fbc0cadc60d6e48504c3a2d17e953c8c8122987991cecf033420d3f9"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/prepare_a100_dataset.py",
+      "bytes": 19323,
+      "sha256": "9187b8c64aa71a6b717c35354065281bef3a7160f3479f19987d1142b802639e",
+      "original_sha256": "9187b8c64aa71a6b717c35354065281bef3a7160f3479f19987d1142b802639e"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/prepare_pi05_all_agents.py",
+      "bytes": 3153,
+      "sha256": "a51fbf89e325c642ffc99f4ddb7e17b470b0dc2ad3a2e624dfee587ffd9e86c0",
+      "original_sha256": "a51fbf89e325c642ffc99f4ddb7e17b470b0dc2ad3a2e624dfee587ffd9e86c0"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/prepare_qwen_vlm_dataset.py",
+      "bytes": 11903,
+      "sha256": "bacc97cb0b46e3d9e52c626873bef2bd320fe18419bb7d4c9711f63f884857b7",
+      "original_sha256": "bacc97cb0b46e3d9e52c626873bef2bd320fe18419bb7d4c9711f63f884857b7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/prepare_qwen_vlm_heldout.py",
+      "bytes": 11606,
+      "sha256": "152124ce3a048f9a6309309920c35b53c168569f1463761b02f357b77abf3b10",
+      "original_sha256": "152124ce3a048f9a6309309920c35b53c168569f1463761b02f357b77abf3b10"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/prepare_ready_done6_dataset.py",
+      "bytes": 9299,
+      "sha256": "8c2eb41b69eaf0dba501d95f99269840844ef151b9e8317c49faa712d772c67e",
+      "original_sha256": "8c2eb41b69eaf0dba501d95f99269840844ef151b9e8317c49faa712d772c67e"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/prepare_ready_done6_pi05_views.py",
+      "bytes": 2524,
+      "sha256": "084f044680b8c94de5979877c0a09dd7b8cc6540e38f8bc8b3d13eb806a6f046",
+      "original_sha256": "084f044680b8c94de5979877c0a09dd7b8cc6540e38f8bc8b3d13eb806a6f046"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/qwen_train_bootstrap.py",
+      "bytes": 6807,
+      "sha256": "95e6f9db38612413cbdfc5f8ae35c830b35a5022cf14e2076cd897247e4b9d44",
+      "original_sha256": "95e6f9db38612413cbdfc5f8ae35c830b35a5022cf14e2076cd897247e4b9d44"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/raw_recorder.py",
+      "bytes": 12515,
+      "sha256": "d148cc369d59c93fcbf80a8fefed0234804d9b7b0a39e9e8e91de2011650e3f0",
+      "original_sha256": "d148cc369d59c93fcbf80a8fefed0234804d9b7b0a39e9e8e91de2011650e3f0"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/ready_done6_contract.py",
+      "bytes": 4071,
+      "sha256": "dc0e6b26edc98eadc0a1429be4d0f19d20d9736abba00e9708ad0d4558cab4cb",
+      "original_sha256": "dc0e6b26edc98eadc0a1429be4d0f19d20d9736abba00e9708ad0d4558cab4cb"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/serve_qwen.py",
+      "bytes": 11460,
+      "sha256": "64509bb99511ec73696c3a6a8f3623eb16d287efe699c595ab67cfa3d47958d6",
+      "original_sha256": "64509bb99511ec73696c3a6a8f3623eb16d287efe699c595ab67cfa3d47958d6"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/task_contract.py",
+      "bytes": 39243,
+      "sha256": "5ab6cb759877a985552ef45051b67a15acd559e4e7bf8cc3ee3dd9c9a2981d49",
+      "original_sha256": "5ab6cb759877a985552ef45051b67a15acd559e4e7bf8cc3ee3dd9c9a2981d49"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/train_a100_groot.py",
+      "bytes": 15640,
+      "sha256": "3e65b0bfc556a30d14c13f2408266f0bc39d30059a62d51bba8fd726d848f78a",
+      "original_sha256": "3e65b0bfc556a30d14c13f2408266f0bc39d30059a62d51bba8fd726d848f78a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/train_a100_groot_ready_done6.py",
+      "bytes": 11164,
+      "sha256": "a4c4c9630d9680089453759119d306f04fcd3b46016faacc4177b9f0bc2baebf",
+      "original_sha256": "a4c4c9630d9680089453759119d306f04fcd3b46016faacc4177b9f0bc2baebf"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/train_a100_pi05.py",
+      "bytes": 7477,
+      "sha256": "cc049b6ef9f86b0f0dc8ebcf6c74cdce5726b56b23aa91895eee8a73dc105fa7",
+      "original_sha256": "cc049b6ef9f86b0f0dc8ebcf6c74cdce5726b56b23aa91895eee8a73dc105fa7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/train_a100_pi05_ready_done6.py",
+      "bytes": 8088,
+      "sha256": "7840fa8563148abffc9886b13c8859059968c1d0bc98ebda1c0784ca54945a79",
+      "original_sha256": "7840fa8563148abffc9886b13c8859059968c1d0bc98ebda1c0784ca54945a79"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/train_blackwell_groot_phase_balanced_pick.py",
+      "bytes": 16127,
+      "sha256": "68ece7618d39fc07fed9ed6990c0822855ced9d46f73c52852a51147bbccdd4e",
+      "original_sha256": "68ece7618d39fc07fed9ed6990c0822855ced9d46f73c52852a51147bbccdd4e"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/train_blackwell_groot_targeted_pick.py",
+      "bytes": 12193,
+      "sha256": "fac111293e602dc9caf283835dfa3587717a9648d780d7e47a0fd9200b9098af",
+      "original_sha256": "fac111293e602dc9caf283835dfa3587717a9648d780d7e47a0fd9200b9098af"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/train_qwen_adapter.py",
+      "bytes": 9182,
+      "sha256": "052af190b621cbfc15eb92132f197ee796f87316882dff9ac3ee2046b1817f75",
+      "original_sha256": "4a3af25c1e686c3b8e82a7cc534aa8c4d112338f48f8d5dbebf770fa51abcd58"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/training_contract.py",
+      "bytes": 10318,
+      "sha256": "874a56181baabcc25a83b754cb9af5fbd31cd335b2a01953a8e9ea32e1382e69",
+      "original_sha256": "874a56181baabcc25a83b754cb9af5fbd31cd335b2a01953a8e9ea32e1382e69"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/upgrade_qwen_vlm_dataset.py",
+      "bytes": 4264,
+      "sha256": "549d80793dc06f30f0a86dc0a2f978da5915f05a458663d3346e940901d37bc4",
+      "original_sha256": "549d80793dc06f30f0a86dc0a2f978da5915f05a458663d3346e940901d37bc4"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/upgrade_qwen_vlm_dataset_v4.py",
+      "bytes": 4873,
+      "sha256": "f18e3ba4851858a3e9ee0db1ebefceb1515da352203f5ebbf0cc50149a9f892f",
+      "original_sha256": "f18e3ba4851858a3e9ee0db1ebefceb1515da352203f5ebbf0cc50149a9f892f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/upgrade_qwen_vlm_dataset_v5.py",
+      "bytes": 4355,
+      "sha256": "60c6bfc29eda162931a940aec650ca0ad3fe4561000f2540ee8119a7dd108c81",
+      "original_sha256": "60c6bfc29eda162931a940aec650ca0ad3fe4561000f2540ee8119a7dd108c81"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/vlm_client.py",
+      "bytes": 4319,
+      "sha256": "0222a679e3253fac9df4c076108e35c61776c1cfd15fcee0cf2b85ef86d244b8",
+      "original_sha256": "0222a679e3253fac9df4c076108e35c61776c1cfd15fcee0cf2b85ef86d244b8"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/vlm_contract.py",
+      "bytes": 10989,
+      "sha256": "a5a0f46ab43c0c86d92b9f004b6ef33672f5597091d7904f17474f582f4e5e81",
+      "original_sha256": "a5a0f46ab43c0c86d92b9f004b6ef33672f5597091d7904f17474f582f4e5e81"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/__init__.py",
+      "bytes": 75,
+      "sha256": "37f8e0747ece22b803dbc2f575b2dd9b5d9ae258f6906c0f753605f0b6931b32",
+      "original_sha256": "37f8e0747ece22b803dbc2f575b2dd9b5d9ae258f6906c0f753605f0b6931b32"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/agent_contract.py",
+      "bytes": 2113,
+      "sha256": "245d5145d5c54e9af9e502715a429b1295c774fe519106ece52753f66bc0aae3",
+      "original_sha256": "245d5145d5c54e9af9e502715a429b1295c774fe519106ece52753f66bc0aae3"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/audit_dataset.py",
+      "bytes": 5167,
+      "sha256": "0d58e14491b03b68b41cf5ed444ae774532a5cfb0f29a69bb8a359dade1cbedd",
+      "original_sha256": "0d58e14491b03b68b41cf5ed444ae774532a5cfb0f29a69bb8a359dade1cbedd"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/calibration_points.py",
+      "bytes": 1486,
+      "sha256": "2a7bb51684734ec221a560d65504a4f33b7d6807ab2f686d2ce0c690bcc00bb2",
+      "original_sha256": "2a7bb51684734ec221a560d65504a4f33b7d6807ab2f686d2ce0c690bcc00bb2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/camera_regions.py",
+      "bytes": 2116,
+      "sha256": "587375286fd74f4930fda5803cd5319a880fa3eb754632c0ea882b866d2a54d0",
+      "original_sha256": "587375286fd74f4930fda5803cd5319a880fa3eb754632c0ea882b866d2a54d0"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/clean_data_config.py",
+      "bytes": 6122,
+      "sha256": "8b946ab4ad3588379a3da83492e4f93c5bbb53047c26c4306c87c12a5f4aab6d",
+      "original_sha256": "8b946ab4ad3588379a3da83492e4f93c5bbb53047c26c4306c87c12a5f4aab6d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/collect_demonstrations.py",
+      "bytes": 9752,
+      "sha256": "c02cbce2506038c687d0c0ad30a34c9b9993d94b72bac2528a556b5c064c3f85",
+      "original_sha256": "fe926b3989310c746df82c5b28ab6f1e11c1ef9680b6c5eb0bd4ea88feec8910"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/compositional_split.py",
+      "bytes": 6784,
+      "sha256": "3d8e2d3fa91cb9cb072e6891d6ca60c1a941b3f343387297a9d7aa3599f14228",
+      "original_sha256": "3d8e2d3fa91cb9cb072e6891d6ca60c1a941b3f343387297a9d7aa3599f14228"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/convert_clean_final_dataset.py",
+      "bytes": 14404,
+      "sha256": "704bf785e1bcd91d67ed308e1f84bcae46096e533a9d93ee0dbd99203240f352",
+      "original_sha256": "704bf785e1bcd91d67ed308e1f84bcae46096e533a9d93ee0dbd99203240f352"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/convert_dataset.py",
+      "bytes": 9117,
+      "sha256": "5445e3f9a67255768e4ab39339a0ae0039b617d1eb4cc5b67917c939fcfe24d2",
+      "original_sha256": "5445e3f9a67255768e4ab39339a0ae0039b617d1eb4cc5b67917c939fcfe24d2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/convert_joint_dataset.py",
+      "bytes": 8365,
+      "sha256": "c334205d3555838f896fa5186c335779f892654af3c8fb63a2782ca74f8424e9",
+      "original_sha256": "c334205d3555838f896fa5186c335779f892654af3c8fb63a2782ca74f8424e9"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/convert_joint_delta_dataset.py",
+      "bytes": 5297,
+      "sha256": "63115ca00eb8f9b9c0b75a389a74f5307a5f97c241b40981fcefece44c03bf6b",
+      "original_sha256": "63115ca00eb8f9b9c0b75a389a74f5307a5f97c241b40981fcefece44c03bf6b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/coordinated_env_cfg.py",
+      "bytes": 4844,
+      "sha256": "90a2ac172a7b0f016943f741080a0b0b94f06bdd9838854b898b0689af9e027f",
+      "original_sha256": "90a2ac172a7b0f016943f741080a0b0b94f06bdd9838854b898b0689af9e027f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/data_config.py",
+      "bytes": 3065,
+      "sha256": "15b7c2d8b63751819ccd66ba3dff1bf0082c9347da16adb7b86f6ce761245af6",
+      "original_sha256": "15b7c2d8b63751819ccd66ba3dff1bf0082c9347da16adb7b86f6ce761245af6"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/data_config_delta.py",
+      "bytes": 313,
+      "sha256": "1f772e99539c523ee1e9b03ad2356fea3b3c67e6ea758f7460c792a59a0a48a9",
+      "original_sha256": "1f772e99539c523ee1e9b03ad2356fea3b3c67e6ea758f7460c792a59a0a48a9"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/dense_access_contract.py",
+      "bytes": 2016,
+      "sha256": "52b721c17d27c03f1c342b48242fbb51358180e0f488c995825afeac8eff136e",
+      "original_sha256": "52b721c17d27c03f1c342b48242fbb51358180e0f488c995825afeac8eff136e"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/dense_controls_contract.py",
+      "bytes": 3487,
+      "sha256": "2006b1171f40ef11509ac024678cf6235bd718b9416035904ceb213371e34e02",
+      "original_sha256": "2006b1171f40ef11509ac024678cf6235bd718b9416035904ceb213371e34e02"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/dense_controls_data_config.py",
+      "bytes": 3381,
+      "sha256": "57a3ed0b7d1045ac4a64eb30329ff3aadfb955e0b0c69a40ec9467b5e05f1c46",
+      "original_sha256": "57a3ed0b7d1045ac4a64eb30329ff3aadfb955e0b0c69a40ec9467b5e05f1c46"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/dense_done_contract.py",
+      "bytes": 2765,
+      "sha256": "9358128f31e779325d1dbe96d9275d973f9d1f27adbf97bcc28751e47b0f11a0",
+      "original_sha256": "9358128f31e779325d1dbe96d9275d973f9d1f27adbf97bcc28751e47b0f11a0"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/dense_done_data_config.py",
+      "bytes": 3141,
+      "sha256": "aabd399865e8830d39d3ae48e3d82e4ba8f96a9ae2669a91872f9cb14dd7a6e7",
+      "original_sha256": "aabd399865e8830d39d3ae48e3d82e4ba8f96a9ae2669a91872f9cb14dd7a6e7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/discrete_head_model.py",
+      "bytes": 10257,
+      "sha256": "8472ef0fdcb277880c5efd6dfb82fbcd7b68d9600d556b9b21321ef3d1421f0c",
+      "original_sha256": "8472ef0fdcb277880c5efd6dfb82fbcd7b68d9600d556b9b21321ef3d1421f0c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/done_publication.py",
+      "bytes": 2187,
+      "sha256": "e2b35485d6b93902cad336a7cd28d83979e1c846dfaada99c34ef9531c6e9c81",
+      "original_sha256": "e2b35485d6b93902cad336a7cd28d83979e1c846dfaada99c34ef9531c6e9c81"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/dual_policy.py",
+      "bytes": 12200,
+      "sha256": "59dc79a0944aa7e38e7f25238c908ef3574947182ce5bc18ab019cffda99bc38",
+      "original_sha256": "59dc79a0944aa7e38e7f25238c908ef3574947182ce5bc18ab019cffda99bc38"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/dual_policy_delta.py",
+      "bytes": 1467,
+      "sha256": "6e402c0ee553a9dae4f2984d8e3bfbdeba1c1a2db38c40eac96653aad53e2cf2",
+      "original_sha256": "6e402c0ee553a9dae4f2984d8e3bfbdeba1c1a2db38c40eac96653aad53e2cf2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/dual_policy_delta_damped.py",
+      "bytes": 753,
+      "sha256": "f8cfb5daab7c0f6abe1501e83c1dee6996186f235206e2ed04d5c2391b83dc82",
+      "original_sha256": "f8cfb5daab7c0f6abe1501e83c1dee6996186f235206e2ed04d5c2391b83dc82"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/evaluate_after_training.py",
+      "bytes": 3727,
+      "sha256": "b4205d3667985fe239453f0449517ee83497ac6dd5d7ad8100aacba8352b8451",
+      "original_sha256": "b4205d3667985fe239453f0449517ee83497ac6dd5d7ad8100aacba8352b8451"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/evaluate_checkpoint_selection.py",
+      "bytes": 2789,
+      "sha256": "6592785b9a20dbe111d8a3b6d92ce33b49b3e329f3c484d12d3a5de1bd89d739",
+      "original_sha256": "6592785b9a20dbe111d8a3b6d92ce33b49b3e329f3c484d12d3a5de1bd89d739"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/evaluate_compositional.py",
+      "bytes": 6924,
+      "sha256": "6e250de8b381267b545fd659217d875b0e72e40d5920e0f55460e09709a176b0",
+      "original_sha256": "6e250de8b381267b545fd659217d875b0e72e40d5920e0f55460e09709a176b0"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/evaluate_groot.py",
+      "bytes": 15747,
+      "sha256": "eca25ad75e0c6fb710a00ed862d935e4339c139e9119d310770cb5196a657152",
+      "original_sha256": "2b7f536405b64b2fd57e19e40fa421d58f098489fd2504a34ed54fa61bac02fe"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/evaluate_learned_only.py",
+      "bytes": 11008,
+      "sha256": "6dd9773118c7c4ac7662968027e5682f8a5b2dadab390075c24d601beafa191e",
+      "original_sha256": "526340a4197ad9276f2bd4ee66af745e4f6be7e6789e0d9d2a6f311ba9fb5bfd"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/evaluate_single_episode.py",
+      "bytes": 4041,
+      "sha256": "f667c531a4d6aade0745697b55e351b195ff04c8cb8c12a6a803c797925d10a4",
+      "original_sha256": "f667c531a4d6aade0745697b55e351b195ff04c8cb8c12a6a803c797925d10a4"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/evaluate_visual_done.py",
+      "bytes": 9859,
+      "sha256": "8ed48f922becd3b6c46fb30009ad5b184f34f2ae064cea4c103558026ae269f1",
+      "original_sha256": "09c5784e963352dad4a58e1cf6d341be55738a09ccc871f3d4e824cab75c0386"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/evaluate_visual_done_heldout.py",
+      "bytes": 15214,
+      "sha256": "b6ffe36a3874c207f93a05346f5e3036e435f79ffc7b3839382405bf1c566a44",
+      "original_sha256": "9406216fcc4fddc4b5f22c39a8cfb99f572d9239b860fd25ffd883a26f127791"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/evaluate_vlm_commands.py",
+      "bytes": 2818,
+      "sha256": "6cc8e9d8036077e5d61d3674612b61b6b1ec6428141ba52e84a57c8eb5371af7",
+      "original_sha256": "6cc8e9d8036077e5d61d3674612b61b6b1ec6428141ba52e84a57c8eb5371af7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/evaluate_vlm_completion.py",
+      "bytes": 2815,
+      "sha256": "16d3cd1c4dd87e858bcca74f8881d87c08eadec78f03156fb9644edcd938f76c",
+      "original_sha256": "16d3cd1c4dd87e858bcca74f8881d87c08eadec78f03156fb9644edcd938f76c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/finetune_entry_balanced.py",
+      "bytes": 2931,
+      "sha256": "1afcf94651613d554c9c816b2649e821e876b30cb1b70d7552964bd0e1a2f2e5",
+      "original_sha256": "1afcf94651613d554c9c816b2649e821e876b30cb1b70d7552964bd0e1a2f2e5"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/finetune_memory_bounded.py",
+      "bytes": 2123,
+      "sha256": "97b9d18163e2cd8fa4aa0a776ee6913126a8aa213cc10dfa7cca443c59d3c85a",
+      "original_sha256": "97b9d18163e2cd8fa4aa0a776ee6913126a8aa213cc10dfa7cca443c59d3c85a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/finetune_phase_balanced.py",
+      "bytes": 2736,
+      "sha256": "1a668e8ff1945902202a8dae3e61a13631147c146101cca553ec23ee7be4fa2e",
+      "original_sha256": "1a668e8ff1945902202a8dae3e61a13631147c146101cca553ec23ee7be4fa2e"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/finetune_temporal_balanced.py",
+      "bytes": 2750,
+      "sha256": "7b4bce2c24c7c8a4ccb381d86abe1cf3e9cee9c18553795c0a4576568bba1848",
+      "original_sha256": "7b4bce2c24c7c8a4ccb381d86abe1cf3e9cee9c18553795c0a4576568bba1848"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/finish_collection.py",
+      "bytes": 9631,
+      "sha256": "e71ffd33e49051cdd42cbcfb7afac18e4acf913abdcc04b7aaa2ba643d9b2ac5",
+      "original_sha256": "bef97a2b4783e001150d143fd7f0920f823084f6b05b02c3f06f28ddc3a6d9f3"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/fixed_normalization.py",
+      "bytes": 6963,
+      "sha256": "ef8fc177fca131439e7cee3450d59e015b58f3b53742b822560f2d13669d9417",
+      "original_sha256": "ef8fc177fca131439e7cee3450d59e015b58f3b53742b822560f2d13669d9417"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/jacobian_utils.py",
+      "bytes": 838,
+      "sha256": "d88ecc5b102da211c6cd6eeeb9fa1d6d859fa222361c3d3532e3084dd6c4295c",
+      "original_sha256": "d88ecc5b102da211c6cd6eeeb9fa1d6d859fa222361c3d3532e3084dd6c4295c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/joint_control_utils.py",
+      "bytes": 648,
+      "sha256": "c06420c3c94579ecca833904ebc812a35f611ef8894e67f1d536da30d39ac938",
+      "original_sha256": "c06420c3c94579ecca833904ebc812a35f611ef8894e67f1d536da30d39ac938"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/joint_delta_preflight.py",
+      "bytes": 3818,
+      "sha256": "7bb190db4d26f2287bb21c24965e3dcdc89f3848938a92fa055271a035daa83c",
+      "original_sha256": "7bb190db4d26f2287bb21c24965e3dcdc89f3848938a92fa055271a035daa83c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/joint_limit_ik.py",
+      "bytes": 3292,
+      "sha256": "52f60f21e0d28abfe297bff8edb29c112f5073e31151c8c1f80bf9d594e21fc6",
+      "original_sha256": "52f60f21e0d28abfe297bff8edb29c112f5073e31151c8c1f80bf9d594e21fc6"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/learned_execution_contract.py",
+      "bytes": 2292,
+      "sha256": "65a11eae9684da38b2a4167fad03f3d7d6591133c546abe42f86a2e672583365",
+      "original_sha256": "65a11eae9684da38b2a4167fad03f3d7d6591133c546abe42f86a2e672583365"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/memory_training_config.py",
+      "bytes": 1003,
+      "sha256": "73f1e3e02cf6989f497312c68ed458e514ba8449abc59408ed5db732b9dc9f9a",
+      "original_sha256": "73f1e3e02cf6989f497312c68ed458e514ba8449abc59408ed5db732b9dc9f9a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/official_flow_data_config.py",
+      "bytes": 4634,
+      "sha256": "2864a7dc3838d7674c016a56648594c766b081e0a6d82bcfb5c8975e282b0259",
+      "original_sha256": "2864a7dc3838d7674c016a56648594c766b081e0a6d82bcfb5c8975e282b0259"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/phase_sampling.py",
+      "bytes": 2759,
+      "sha256": "7bdb8a2d523eaf27adedd72d9aeb259536815dbff42d6784607fecc53f997b57",
+      "original_sha256": "7bdb8a2d523eaf27adedd72d9aeb259536815dbff42d6784607fecc53f997b57"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/preflight_entry_sampling.py",
+      "bytes": 3208,
+      "sha256": "2a85477dd0d81ddc12adff2f1119a925b04d63f39d538d3d6894dc037c18306c",
+      "original_sha256": "2a85477dd0d81ddc12adff2f1119a925b04d63f39d538d3d6894dc037c18306c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/prepare_compositional_dataset.py",
+      "bytes": 7783,
+      "sha256": "18c87219993e7a9cb3c9ca21923b4459b1569f96692e869249dfda956db49327",
+      "original_sha256": "18c87219993e7a9cb3c9ca21923b4459b1569f96692e869249dfda956db49327"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/pure_official_flow_data_config.py",
+      "bytes": 2827,
+      "sha256": "926a3d93c1eb22a28cbf5318f2232a040936b5ef8709776f6b36a22dc2cf3d0a",
+      "original_sha256": "926a3d93c1eb22a28cbf5318f2232a040936b5ef8709776f6b36a22dc2cf3d0a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/rgbd_ball_perception.py",
+      "bytes": 5371,
+      "sha256": "7ee54d59db23def4f372bbee24185d0626298e924a230725b9857d345762d5e3",
+      "original_sha256": "7ee54d59db23def4f372bbee24185d0626298e924a230725b9857d345762d5e3"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/rgbd_ball_perception_kinematic.py",
+      "bytes": 1792,
+      "sha256": "22e63b302d5245e4d49e8ffdc45a3065ecba008bf5d969b0b21e006af5e68eda",
+      "original_sha256": "22e63b302d5245e4d49e8ffdc45a3065ecba008bf5d969b0b21e006af5e68eda"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/serve_vlm.py",
+      "bytes": 16287,
+      "sha256": "f8be53622393818c526be926952ef0dbb481a3fda221092086bb8f16b76257e2",
+      "original_sha256": "f8be53622393818c526be926952ef0dbb481a3fda221092086bb8f16b76257e2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/single_episode_sampling.py",
+      "bytes": 581,
+      "sha256": "ff855965f915f55331e2a65fb0f141940bde1ce4e029791b2070090e48113f5f",
+      "original_sha256": "ff855965f915f55331e2a65fb0f141940bde1ce4e029791b2070090e48113f5f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/task_contract.py",
+      "bytes": 10107,
+      "sha256": "27d959c9f5d507ff96367b3664937ab6bf858dcb393f417a86436d1b1a9a5313",
+      "original_sha256": "27d959c9f5d507ff96367b3664937ab6bf858dcb393f417a86436d1b1a9a5313"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/tcp_jacobian_action.py",
+      "bytes": 977,
+      "sha256": "74a514d9586659c84d48ad0664173e6dada0ec298c7f8fafc81a8522f98bb09d",
+      "original_sha256": "74a514d9586659c84d48ad0664173e6dada0ec298c7f8fafc81a8522f98bb09d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/temporal_entry_sampling.py",
+      "bytes": 3540,
+      "sha256": "f290a1a2472e9924437bfef64f730e0162985e568c221a909d07f60561d5ffbe",
+      "original_sha256": "f290a1a2472e9924437bfef64f730e0162985e568c221a909d07f60561d5ffbe"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/temporal_phase_sampling.py",
+      "bytes": 3076,
+      "sha256": "a8678dd48c25e3b64b5283470d517f825a077c4974159325b1b65d5754614694",
+      "original_sha256": "a8678dd48c25e3b64b5283470d517f825a077c4974159325b1b65d5754614694"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/temporal_sampling.py",
+      "bytes": 1660,
+      "sha256": "7004419c0a74bc84c40dfd6f1a911af7af715569dd298af20e73e29e002ddf1e",
+      "original_sha256": "7004419c0a74bc84c40dfd6f1a911af7af715569dd298af20e73e29e002ddf1e"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/test_dense_access_contract.py",
+      "bytes": 1172,
+      "sha256": "df6e6c630ce025fca4e356fd62cf327ec9d3402db870cf6595f1ec8f22602107",
+      "original_sha256": "df6e6c630ce025fca4e356fd62cf327ec9d3402db870cf6595f1ec8f22602107"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/test_dense_controls_contract.py",
+      "bytes": 2068,
+      "sha256": "ed05732cb9b2ffb5d99cec6925df61ee5496055ad85d90d70555ba9201231f47",
+      "original_sha256": "ed05732cb9b2ffb5d99cec6925df61ee5496055ad85d90d70555ba9201231f47"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/test_dense_done_contract.py",
+      "bytes": 1471,
+      "sha256": "58e61c35fc753fedeecdbf1579068aa1b8dde0f3399dab7efb93e8a7e79dd760",
+      "original_sha256": "58e61c35fc753fedeecdbf1579068aa1b8dde0f3399dab7efb93e8a7e79dd760"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/test_inference_noise.py",
+      "bytes": 3064,
+      "sha256": "2fc67c34684befbfc8010cce10e2ee61c14227c86e4277b27f54d44c23e7a829",
+      "original_sha256": "2fc67c34684befbfc8010cce10e2ee61c14227c86e4277b27f54d44c23e7a829"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/test_memory_bounded_training.py",
+      "bytes": 2281,
+      "sha256": "3358ccf5cecf723da852f41c56d410a2fa9a333300880f4c6b52902805b01e5d",
+      "original_sha256": "3358ccf5cecf723da852f41c56d410a2fa9a333300880f4c6b52902805b01e5d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/test_temporal_entry_sampling.py",
+      "bytes": 2233,
+      "sha256": "7545f0d29d11f325cd957ab99cb09eb68de2c913daa6ed1bf567103249830bc9",
+      "original_sha256": "7545f0d29d11f325cd957ab99cb09eb68de2c913daa6ed1bf567103249830bc9"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/test_training_dependencies.py",
+      "bytes": 2695,
+      "sha256": "51d4db3ec97fda922ca3eb1eca393bb86ab46bd8b4b4a385700cb0bf835c01d1",
+      "original_sha256": "51d4db3ec97fda922ca3eb1eca393bb86ab46bd8b4b4a385700cb0bf835c01d1"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/train.py",
+      "bytes": 22107,
+      "sha256": "fc36f229fc1c749ff8e0ddaa0c0682a495ec19759f467a2f8e9590bcc59b8e14",
+      "original_sha256": "a8a54d25b13d4b6b0885cd47315063062fd85edc09bac9c77420e56a07686655"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/train_causal_controls_final.py",
+      "bytes": 13651,
+      "sha256": "d2f72e380eadbd38b3d65ea5b0434042784f4697b90d9ece50d77f2ecf2f6c03",
+      "original_sha256": "882f44e16c38758d54abee9012491b17a1024e41722765c01c1c5e85b9557de9"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/train_clean_final.py",
+      "bytes": 9921,
+      "sha256": "2c4a90ef871e2b908eac74088a4adc0a5d427279b3f32f2a3445abac6e39ba73",
+      "original_sha256": "43454897fadadc48f26352e7bfb9f001f721b6d0767f2a2388f649b8fe84281a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/train_dense_done_head_correction.py",
+      "bytes": 2237,
+      "sha256": "48422b05b9d8a6c07fc008d9761bfbdd7d8077a6e9c5b82c7c0425191fc1333e",
+      "original_sha256": "9a1d2789a711625239a2280651cbb69285a82f06facc819d76aec1472ebbb361"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/train_dense_final.py",
+      "bytes": 11209,
+      "sha256": "f33cb08b0b8dcea4cf4b7fe2c2f1b523c62b18f76f0ec2cf81bbc5683a2b86ca",
+      "original_sha256": "61ad0b515d3d6e13fa244e835c8ea545eb9d48f141a1d7e6728c741245d53132"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/train_discrete_head_bootstrap.py",
+      "bytes": 1867,
+      "sha256": "b274c8c12e8fdb57d8af9eae96a59f843366da1f6b3858c66fbbbfd400a7c4ac",
+      "original_sha256": "b54a1709348316fbeb1a7061a62b8d1e47868b235188d1c8ec89d29eaa3872b3"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/training_dependencies.py",
+      "bytes": 2503,
+      "sha256": "e902e477a30e393e022cc0033d6b4adb708e95ad8d3ae30a85d6fe8f5f2c1467",
+      "original_sha256": "e902e477a30e393e022cc0033d6b4adb708e95ad8d3ae30a85d6fe8f5f2c1467"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/video_conversion.py",
+      "bytes": 1557,
+      "sha256": "5f125e655d0cc7a16adbdc1afb650b6f0c7a2a9efedc0190b506c9b8988871c2",
+      "original_sha256": "5f125e655d0cc7a16adbdc1afb650b6f0c7a2a9efedc0190b506c9b8988871c2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBallsPhysics100/__init__.py",
+      "bytes": 81,
+      "sha256": "65ee706cce788bfa8341a0ea0a333afd971ea39ab6b33fcde752eb5b22f68f2a",
+      "original_sha256": "65ee706cce788bfa8341a0ea0a333afd971ea39ab6b33fcde752eb5b22f68f2a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBallsPhysics100/contract.py",
+      "bytes": 5857,
+      "sha256": "133e2e483683a788b78cfa321bf338914b0ad2a4f09ee2d3a110e1207e9a0348",
+      "original_sha256": "133e2e483683a788b78cfa321bf338914b0ad2a4f09ee2d3a110e1207e9a0348"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBallsPhysics100/convert_dataset.py",
+      "bytes": 12483,
+      "sha256": "49db27abf32fcef63d3ffea35906b43a9cd1de8768b2f4f580c85f52d56aee25",
+      "original_sha256": "49db27abf32fcef63d3ffea35906b43a9cd1de8768b2f4f580c85f52d56aee25"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBallsPhysics100/convert_dataset_parallel.py",
+      "bytes": 14850,
+      "sha256": "ca6c7d66a1fb641f288c0d0c6f7db723e18a05e3d665cee9c80ac591219e3086",
+      "original_sha256": "ca6c7d66a1fb641f288c0d0c6f7db723e18a05e3d665cee9c80ac591219e3086"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBallsPhysics100/data_config.py",
+      "bytes": 232,
+      "sha256": "d52a01372bfa4a3df47a1f212e3cdfe8cf6aca03343a52a70a7279c7edcd026a",
+      "original_sha256": "d52a01372bfa4a3df47a1f212e3cdfe8cf6aca03343a52a70a7279c7edcd026a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBallsPhysics100/dataset.py",
+      "bytes": 818,
+      "sha256": "4449c05094aa4c8e64a4a295c0c724051a504830474e2fb92324c2ad4d135891",
+      "original_sha256": "4449c05094aa4c8e64a4a295c0c724051a504830474e2fb92324c2ad4d135891"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBallsPhysics100/dual_policy.py",
+      "bytes": 3074,
+      "sha256": "2de749a868f8e6166ea90d685287b8d9993e9fa510cd800baa061f73ade86bd1",
+      "original_sha256": "2de749a868f8e6166ea90d685287b8d9993e9fa510cd800baa061f73ade86bd1"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBallsPhysics100/execution.py",
+      "bytes": 2910,
+      "sha256": "514a578dbe2b65d342bc5976496402189f776eb78cb476dfa6a515802521665f",
+      "original_sha256": "514a578dbe2b65d342bc5976496402189f776eb78cb476dfa6a515802521665f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBallsPhysics100/finetune.py",
+      "bytes": 4135,
+      "sha256": "0c0d9ac2577fa6660571672a146c3a55c256a2ee809664c9f80882d3e71c472e",
+      "original_sha256": "0c0d9ac2577fa6660571672a146c3a55c256a2ee809664c9f80882d3e71c472e"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBallsPhysics100/memory_config.py",
+      "bytes": 560,
+      "sha256": "b696276d360b988b6166ca61534311f5db325a905142027c00b85c08b6f57229",
+      "original_sha256": "b696276d360b988b6166ca61534311f5db325a905142027c00b85c08b6f57229"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBallsPhysics100/preflight.py",
+      "bytes": 3745,
+      "sha256": "85fb06099a8bbd02084701188f3510cd2458694bdb282f6b96744f7f72e445df",
+      "original_sha256": "85fb06099a8bbd02084701188f3510cd2458694bdb282f6b96744f7f72e445df"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBallsPhysics100/sampling.py",
+      "bytes": 2636,
+      "sha256": "8b7c1733f2074c1bfa132abb6642f723695f8fa25b792b2821d9ed320b9cef36",
+      "original_sha256": "8b7c1733f2074c1bfa132abb6642f723695f8fa25b792b2821d9ed320b9cef36"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBallsPhysics100/supervisor.py",
+      "bytes": 6749,
+      "sha256": "5f83959b430e572a278a9e655a0485c5a147a1a2ac14d78d6bdfd54af0e4765d",
+      "original_sha256": "5f83959b430e572a278a9e655a0485c5a147a1a2ac14d78d6bdfd54af0e4765d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBallsPhysics100/video.py",
+      "bytes": 3470,
+      "sha256": "987ff13fb94c238264f5cbf145e8636006c47c31c3f8fdf21310713642fe4ee2",
+      "original_sha256": "987ff13fb94c238264f5cbf145e8636006c47c31c3f8fdf21310713642fe4ee2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/__init__.py",
+      "bytes": 186,
+      "sha256": "281bd03936a3e883880c2f951acc0aee7c494e5ca5115a21eb9815a321eecee2",
+      "original_sha256": "281bd03936a3e883880c2f951acc0aee7c494e5ca5115a21eb9815a321eecee2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/convert_lerobot_v3_to_groot_v2.py",
+      "bytes": 19083,
+      "sha256": "07e80dc731ff977110221937dea0f077b073ddff27a1d8081f957dbf33ba6c56",
+      "original_sha256": "07e80dc731ff977110221937dea0f077b073ddff27a1d8081f957dbf33ba6c56"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/mavla_paths.py",
+      "bytes": 2740,
+      "sha256": "91c3882390bb24d460133a142dee8b045d99811fc97cc65cd344190d4bc7e820"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/official_inference_client.py",
+      "bytes": 3794,
+      "sha256": "372f3656138dba1e723ba46609d7ccd4c70d8f8dbb452a5aa36e21f1ffa5788e",
+      "original_sha256": "372f3656138dba1e723ba46609d7ccd4c70d8f8dbb452a5aa36e21f1ffa5788e"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/policy_rng.py",
+      "bytes": 4379,
+      "sha256": "f1d66aa6ded1581cba6a424dcfe7cc2f7a0ca76784a1a1680119a33cf238a92c",
+      "original_sha256": "f1d66aa6ded1581cba6a424dcfe7cc2f7a0ca76784a1a1680119a33cf238a92c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/serve_groot_desk.py",
+      "bytes": 20286,
+      "sha256": "6e1d6793ad7cac5c6e35cc47f4a4f7693cc465f415b92ef514eb1a3e30a6b107",
+      "original_sha256": "471455ce3cb5e57ecc89c55bff78032dcd685ff13adae9a09e83f970537568c4"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/serve_groot_official.py",
+      "bytes": 18486,
+      "sha256": "7a3a3d98dddf85d4cae1eff2826faedf700c5974c1559676e235241f47bc9c8b",
+      "original_sha256": "feaa779de53a0e75d54f34c190b5661d1a330ef54aace87916f9c9b10653d057"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/train_groot_official.py",
+      "bytes": 30867,
+      "sha256": "a09e188674ada235f6ce5db6d4e8ca9643fc4075714af67f0e069af04db54bfa",
+      "original_sha256": "92b0fe46883282913d29159e2cbafd675cb76accc115b3c4683cf18dd58dddf9"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/validate_groot_official_checkpoint.py",
+      "bytes": 6689,
+      "sha256": "1125b16cec45e9ec7118e59653244182898c8ab4b54942ce211c0af642d78a87",
+      "original_sha256": "1125b16cec45e9ec7118e59653244182898c8ab4b54942ce211c0af642d78a87"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/CoverObjects_FourAgents_v2/__init__.py",
+      "bytes": 88,
+      "sha256": "faccc037a640b9e4b1d2861a65e91414e75ba3ca04d755ad97da382312949f29",
+      "original_sha256": "faccc037a640b9e4b1d2861a65e91414e75ba3ca04d755ad97da382312949f29"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/CoverObjects_FourAgents_v2/base_config.py",
+      "bytes": 2962,
+      "sha256": "c4705430b89c59b6aedaac9509d4195c8569d3327dd8547d99165382a83fe497",
+      "original_sha256": "c4705430b89c59b6aedaac9509d4195c8569d3327dd8547d99165382a83fe497"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/CoverObjects_FourAgents_v2/evaluate_epoch.py",
+      "bytes": 180,
+      "sha256": "79a476514f14b0a75a23a952fbc57597c74bffc377a4c945ab069cfdaeb598c4",
+      "original_sha256": "79a476514f14b0a75a23a952fbc57597c74bffc377a4c945ab069cfdaeb598c4"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/CoverObjects_FourAgents_v2/four_agent_policy.py",
+      "bytes": 717,
+      "sha256": "fbfa07fe0650fd1320c930db7c70be0e9929333d3e76f5bf59ce7a0f21fe3981",
+      "original_sha256": "fbfa07fe0650fd1320c930db7c70be0e9929333d3e76f5bf59ce7a0f21fe3981"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/CoverObjects_FourAgents_v2/policy.py",
+      "bytes": 1895,
+      "sha256": "af61ce0cf7bc0c904c78572a3b58a507f3ae30635a06c879577e8951243bf2f4",
+      "original_sha256": "af61ce0cf7bc0c904c78572a3b58a507f3ae30635a06c879577e8951243bf2f4"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/CoverObjects_FourAgents_v2/prepare.py",
+      "bytes": 4507,
+      "sha256": "2850fe95a7697d8ef0050dcc671b71f0c0a8e9e8b18352bd702280351a254e70",
+      "original_sha256": "2850fe95a7697d8ef0050dcc671b71f0c0a8e9e8b18352bd702280351a254e70"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/CoverObjects_FourAgents_v2/serve.py",
+      "bytes": 2998,
+      "sha256": "77e8e4074039902d564a9666947801cf5a80540cd4c7dc4bd48359704ea32fc3",
+      "original_sha256": "77e8e4074039902d564a9666947801cf5a80540cd4c7dc4bd48359704ea32fc3"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/CoverObjects_FourAgents_v2/shared.py",
+      "bytes": 605,
+      "sha256": "fa64e9f4a732482d468620c1cc7afa299bc983bd37a1aa837104b00a4d6f3a5c",
+      "original_sha256": "fa64e9f4a732482d468620c1cc7afa299bc983bd37a1aa837104b00a4d6f3a5c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/CoverObjects_FourAgents_v2/smoke_checkpoint.py",
+      "bytes": 274,
+      "sha256": "6f723e02f540dfe602545f5a0663f63ad4996fdd82b60ae79d22530773a4dbc8",
+      "original_sha256": "6f723e02f540dfe602545f5a0663f63ad4996fdd82b60ae79d22530773a4dbc8"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/CoverObjects_FourAgents_v2/train.py",
+      "bytes": 3243,
+      "sha256": "a3f181c0cc3910d07f0fb63a324d3040b37ccf5d4d7dc4d3c01dc7c86865f503",
+      "original_sha256": "a3f181c0cc3910d07f0fb63a324d3040b37ccf5d4d7dc4d3c01dc7c86865f503"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/CoverObjects_FourAgents_v2/train_epochs.py",
+      "bytes": 18937,
+      "sha256": "d11f3dc7c1e974e9acde975042a5e75e74950164a4c703b8d26933584d87e2fa",
+      "original_sha256": "d11f3dc7c1e974e9acde975042a5e75e74950164a4c703b8d26933584d87e2fa"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/FlipBoxes_v2/__init__.py",
+      "bytes": 45,
+      "sha256": "ef4468e9569ae93a85bdf94eefda1d4db6f0af842208b8d6410d0337476a60de",
+      "original_sha256": "ef4468e9569ae93a85bdf94eefda1d4db6f0af842208b8d6410d0337476a60de"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/FlipBoxes_v2/base_config.py",
+      "bytes": 7685,
+      "sha256": "7a44cb285e09e4117748652a9b6bc3c37bf1a57278898fc5ac936884d6bc023c",
+      "original_sha256": "7a44cb285e09e4117748652a9b6bc3c37bf1a57278898fc5ac936884d6bc023c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/FlipBoxes_v2/dual_pi05_policy.py",
+      "bytes": 7328,
+      "sha256": "39586129634c898106c65ad39ecedecf096db50d47e0af3787d400d0e6fa5b2c",
+      "original_sha256": "39586129634c898106c65ad39ecedecf096db50d47e0af3787d400d0e6fa5b2c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/FlipBoxes_v2/flipboxes_contract.py",
+      "bytes": 1462,
+      "sha256": "4f694cd76381a888e4249ccd3c698ade8d552501b7f697cd061e6356d362014a",
+      "original_sha256": "4f694cd76381a888e4249ccd3c698ade8d552501b7f697cd061e6356d362014a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/FlipBoxes_v2/flipboxes_policy.py",
+      "bytes": 2809,
+      "sha256": "431fba50674650cdffe86759c969491900877500fda3e2404e3ad1d878f1e8c8",
+      "original_sha256": "431fba50674650cdffe86759c969491900877500fda3e2404e3ad1d878f1e8c8"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/FlipBoxes_v2/north_config.py",
+      "bytes": 1616,
+      "sha256": "f364c01ab0cbbceb59277dd7e493b85b3591a7d6f36eec855b5fc933de5db987",
+      "original_sha256": "f364c01ab0cbbceb59277dd7e493b85b3591a7d6f36eec855b5fc933de5db987"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/FlipBoxes_v2/north_quality40_config.py",
+      "bytes": 1593,
+      "sha256": "8d7f2b6c5debe3efc2c9bfffa4f60a0af89add941da19af694788d1e50731b54",
+      "original_sha256": "8d7f2b6c5debe3efc2c9bfffa4f60a0af89add941da19af694788d1e50731b54"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/FlipBoxes_v2/south_config.py",
+      "bytes": 1510,
+      "sha256": "daf6b7f85ac2581f72ec01cda50c2172989507f547de8fd370bd6ff9608a3525",
+      "original_sha256": "daf6b7f85ac2581f72ec01cda50c2172989507f547de8fd370bd6ff9608a3525"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/FlipBoxes_v2/south_quality40_config.py",
+      "bytes": 1593,
+      "sha256": "2f4506e12c2272c33c3c1bbb44b3bcb9239f28b598e70a4b1e48268ed7361ee0",
+      "original_sha256": "2f4506e12c2272c33c3c1bbb44b3bcb9239f28b598e70a4b1e48268ed7361ee0"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/PegInHole_Easy_Desk_v3/__init__.py",
+      "bytes": 70,
+      "sha256": "b8f50334a5bc00f72f24e7436eb02cbc3e1e64c0b4948d44148b881e77647119",
+      "original_sha256": "b8f50334a5bc00f72f24e7436eb02cbc3e1e64c0b4948d44148b881e77647119"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/PegInHole_Easy_Desk_v3/dataset.py",
+      "bytes": 16943,
+      "sha256": "48575290f971c53abf95b8394bbdbb3e7d5e156f6faeb5bc552f2af1043018f8",
+      "original_sha256": "f84069b30a20e75e3feb8eae4cb15f81c89e714a6d10096c1dc1b4b86663043c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/PegInHole_Easy_Desk_v3/serve_inference.py",
+      "bytes": 6794,
+      "sha256": "e167cb346070e9cdd403ad9ed830a5b277ed223627649f7664e04dc7931c7ab6",
+      "original_sha256": "e167cb346070e9cdd403ad9ed830a5b277ed223627649f7664e04dc7931c7ab6"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/PegInHole_Easy_Desk_v3/train_a100.py",
+      "bytes": 7611,
+      "sha256": "f4415a17efa7015ac123ce71f2f2753533f9d3049582a132ee1d28bdf16d6ae1",
+      "original_sha256": "4ed2cc0eb68651bceeb16e275abea9d6a5d17398855107b6d31bc43799ae8f8d"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/PegInHole_Easy_Desk_v3/train_blackwell.py",
+      "bytes": 7605,
+      "sha256": "f0a4247ac835f9c0712c64f2e85c18e62b421f89a901caa5142d4ff02d1a0e65",
+      "original_sha256": "754f2147a43e50eabc1006d3ae9b494ffbb96f78af0f24795ec8f2f251382010"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/PegInHole_Easy_Desk_v3/train_blackwell_resume.py",
+      "bytes": 9195,
+      "sha256": "e188bfcb83ffd5230f300c7df30942cae805464bb181e0bfad82a8bb24ad374a",
+      "original_sha256": "08bcd24305eef34f61e145b0537321b16605c8041cb85c1a3f861e1803ecc53c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBalls/__init__.py",
+      "bytes": 82,
+      "sha256": "3cae23c477affc910b895426c1e49b872b6ef1b2df5b6389f6c70f2924f64b31",
+      "original_sha256": "3cae23c477affc910b895426c1e49b872b6ef1b2df5b6389f6c70f2924f64b31"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBalls/base_config.py",
+      "bytes": 3223,
+      "sha256": "63353a8bbd0d3e17742cc43c836348d65c81abdda61ab12575b317d41ab95e3c",
+      "original_sha256": "63353a8bbd0d3e17742cc43c836348d65c81abdda61ab12575b317d41ab95e3c"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBalls/dual_policy.py",
+      "bytes": 4539,
+      "sha256": "fed78b86497dc7e93c71173a64c2aa265836d67bacdc1dbfd5d1b6dbd0a81b2b",
+      "original_sha256": "fed78b86497dc7e93c71173a64c2aa265836d67bacdc1dbfd5d1b6dbd0a81b2b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBalls/evaluate.py",
+      "bytes": 12580,
+      "sha256": "e70dc48311d1ed7aa52038476fd8b932bea142ff28d2a4d71af432f20a2277b0",
+      "original_sha256": "2b08e5043ac4064ad854f05e169bed144b1194a8e5124a2ce73b27a849292b4a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBalls/north_config.py",
+      "bytes": 287,
+      "sha256": "8f280b6a37b0331a0a9339d037b21e3010acd5634308253c9d7a64a120d84770",
+      "original_sha256": "8f280b6a37b0331a0a9339d037b21e3010acd5634308253c9d7a64a120d84770"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBalls/policy.py",
+      "bytes": 1627,
+      "sha256": "a727dcf7d1b93019c99aa08a41e931099c103c91b4a0bb8f8a176ec377e12ea4",
+      "original_sha256": "a727dcf7d1b93019c99aa08a41e931099c103c91b4a0bb8f8a176ec377e12ea4"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBalls/prepare.py",
+      "bytes": 7443,
+      "sha256": "01c67e6bc1fd9de30f9eeb272551b4a1800ea639a1727f1814b862f3c6795cde",
+      "original_sha256": "01c67e6bc1fd9de30f9eeb272551b4a1800ea639a1727f1814b862f3c6795cde"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBalls/serve.py",
+      "bytes": 2455,
+      "sha256": "6fe481560a6b8584614a3cfc80ecc06465347ef42e715afcaab478d6e0a47cae",
+      "original_sha256": "6fe481560a6b8584614a3cfc80ecc06465347ef42e715afcaab478d6e0a47cae"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBalls/south_config.py",
+      "bytes": 287,
+      "sha256": "60f1691e3b77eb6a23ae25a53ae8e1b1d83ed3cec97298d6cf11e29154adcf67",
+      "original_sha256": "60f1691e3b77eb6a23ae25a53ae8e1b1d83ed3cec97298d6cf11e29154adcf67"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBalls/train.py",
+      "bytes": 3301,
+      "sha256": "38a29c6dd5b385c4fd1f7fcf9a3b45c7f5bf9c895d5345f3e28a42704545397c",
+      "original_sha256": "6340369496de8d11032e2b94abcf1b130ac8b8020bcbad97a8e56a1283ec4df6"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBalls/validate_when_ready.py",
+      "bytes": 4217,
+      "sha256": "8a937abe61d0855f495b19cb78c0aeeed47277e62c5c7ed1a96bf9ae5010f0c8",
+      "original_sha256": "8a937abe61d0855f495b19cb78c0aeeed47277e62c5c7ed1a96bf9ae5010f0c8"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsCartesianRotvec/__init__.py",
+      "bytes": 75,
+      "sha256": "286c0a1af0a21edde164da9c7d1de3e4fde9cfe4fcd9030ae7a15cc55b0b948f",
+      "original_sha256": "286c0a1af0a21edde164da9c7d1de3e4fde9cfe4fcd9030ae7a15cc55b0b948f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsCartesianRotvec/config.py",
+      "bytes": 3845,
+      "sha256": "87a58f206ff3286246af6cee5bd4e8becd9a62be21d901ed3d2fd9755e871fd0",
+      "original_sha256": "87a58f206ff3286246af6cee5bd4e8becd9a62be21d901ed3d2fd9755e871fd0"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsCartesianRotvec/dual_policy.py",
+      "bytes": 5462,
+      "sha256": "6038fb462203321ea95c179e05974f3b2b96fc3456b68af3e971afb992ba3b19",
+      "original_sha256": "6038fb462203321ea95c179e05974f3b2b96fc3456b68af3e971afb992ba3b19"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsCartesianRotvec/policy.py",
+      "bytes": 1454,
+      "sha256": "3e117770a4874f4ef8d6cefeba9c563747e34cce3217ebae435799f0dab9a1f5",
+      "original_sha256": "3e117770a4874f4ef8d6cefeba9c563747e34cce3217ebae435799f0dab9a1f5"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsCartesianRotvec/prepare.py",
+      "bytes": 4857,
+      "sha256": "70d1f27c1292f4517846b6271ca3d26d108143b60fb52dd86f782dd84d26c0d2",
+      "original_sha256": "70d1f27c1292f4517846b6271ca3d26d108143b60fb52dd86f782dd84d26c0d2"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsCartesianRotvec/train.py",
+      "bytes": 2209,
+      "sha256": "ebcf155480d46c120e97893fec14ed366c9e8608dd1386046f1eec225cf28eba",
+      "original_sha256": "c98cba418c19a026e5238ac789403ae9436b1845cbbb11173e52ab8fa4b82c70"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsPhysics/__init__.py",
+      "bytes": 73,
+      "sha256": "7f6e471bd43aeebf4a2525dea8ce9d029527a73f8cce3639b56315308650ea01",
+      "original_sha256": "7f6e471bd43aeebf4a2525dea8ce9d029527a73f8cce3639b56315308650ea01"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsPhysics/config.py",
+      "bytes": 2776,
+      "sha256": "864338510b46e02912e7ce2828df24a49f6f5ca43ea86203cd80702403189ef7",
+      "original_sha256": "864338510b46e02912e7ce2828df24a49f6f5ca43ea86203cd80702403189ef7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsPhysics/dual_policy.py",
+      "bytes": 3819,
+      "sha256": "566bbe9c473b102f930cf7e83f009f7f6df8fbbcba90ef57be6531b81500ce4a",
+      "original_sha256": "566bbe9c473b102f930cf7e83f009f7f6df8fbbcba90ef57be6531b81500ce4a"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsPhysics/preflight.py",
+      "bytes": 1984,
+      "sha256": "ca3f6e9d416f363866edd76f7aa9b82709cda584be2ccd52f1b1de4dcaaddbe5",
+      "original_sha256": "ca3f6e9d416f363866edd76f7aa9b82709cda584be2ccd52f1b1de4dcaaddbe5"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsPhysics/prepare.py",
+      "bytes": 7610,
+      "sha256": "e45f92cbb9b8f1de303ec42547f4100218a9405858911c7519b1b735f9b6ca53",
+      "original_sha256": "e45f92cbb9b8f1de303ec42547f4100218a9405858911c7519b1b735f9b6ca53"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsPhysics/sampling.py",
+      "bytes": 4620,
+      "sha256": "52337bc3af7bd9ab1a0b173765b32b54668a10f20ca82dbbc7eeead214f6bfc7",
+      "original_sha256": "52337bc3af7bd9ab1a0b173765b32b54668a10f20ca82dbbc7eeead214f6bfc7"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsPhysics/serve.py",
+      "bytes": 2525,
+      "sha256": "482b29fc0943fcb2657f41440995cff41bb1bbd96bb03e4c15438ebc1fd44e15",
+      "original_sha256": "482b29fc0943fcb2657f41440995cff41bb1bbd96bb03e4c15438ebc1fd44e15"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsPhysics/train.py",
+      "bytes": 4029,
+      "sha256": "e4ec01619c52de82db6fe9040a846a3ceb2dee6357f1e7095ad01803edb58acf",
+      "original_sha256": "94f03123487ca63a9c028459368e717414ad5187a9b534b35c99393d190e5abe"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsPiPureOfficialFlow/config.py",
+      "bytes": 4917,
+      "sha256": "7c2e83a020ea5fc9480ff3a9e0b52973fca8b4d76dc1c7e5d1db86cf4fabc113",
+      "original_sha256": "7c2e83a020ea5fc9480ff3a9e0b52973fca8b4d76dc1c7e5d1db86cf4fabc113"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsPiPureOfficialFlow/policy.py",
+      "bytes": 1963,
+      "sha256": "b22c9e92d37ee2a199ca25fe91dd962340b78eb2aa215d4310baa8574ebe3e27",
+      "original_sha256": "b22c9e92d37ee2a199ca25fe91dd962340b78eb2aa215d4310baa8574ebe3e27"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsTemporal/__init__.py",
+      "bytes": 85,
+      "sha256": "0fe8680982bafdae0a6a1247c6a4f3106b613a755b318b56ce3c86db0eeb41f6",
+      "original_sha256": "0fe8680982bafdae0a6a1247c6a4f3106b613a755b318b56ce3c86db0eeb41f6"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsTemporal/base_config.py",
+      "bytes": 1025,
+      "sha256": "bee004599244d80bcec84a320ac51481baf9afe89b125224bd0f366815fae526",
+      "original_sha256": "bee004599244d80bcec84a320ac51481baf9afe89b125224bd0f366815fae526"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsTemporal/sampling.py",
+      "bytes": 6850,
+      "sha256": "45bb9c8e683045f8179780aac2ff9ef84488850b98f5dcf687c3f0dae601fb6b",
+      "original_sha256": "45bb9c8e683045f8179780aac2ff9ef84488850b98f5dcf687c3f0dae601fb6b"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/compute_norm_stats_pi05.py",
+      "bytes": 4273,
+      "sha256": "0c5684f0829ea3ed66137f25f614fd303e5c78d4d7222a8a4da29371561012e3",
+      "original_sha256": "0c5684f0829ea3ed66137f25f614fd303e5c78d4d7222a8a4da29371561012e3"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/mavla_paths.py",
+      "bytes": 2740,
+      "sha256": "91c3882390bb24d460133a142dee8b045d99811fc97cc65cd344190d4bc7e820"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/pi05_inference_client.py",
+      "bytes": 2263,
+      "sha256": "42ad8060f8f5ee6d0d0eebcafcd0a2b411c5175caa287788a0dcec2d65cee756",
+      "original_sha256": "42ad8060f8f5ee6d0d0eebcafcd0a2b411c5175caa287788a0dcec2d65cee756"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/prepare_pi05_dataset.py",
+      "bytes": 6601,
+      "sha256": "57e0249a88b43c07fc968f4729424138d9dd2ee9e3b9d91e84a554a3c095671b",
+      "original_sha256": "bb06e621ef5c62f10b6571a52fa8fda16447e345e3352744758ee232d6d0d19f"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/serve_pi05.py",
+      "bytes": 4049,
+      "sha256": "59d6be5ac39ca33743aee00c8e2e58ed71699e3718b55794103e31ccf0e95d85",
+      "original_sha256": "59d6be5ac39ca33743aee00c8e2e58ed71699e3718b55794103e31ccf0e95d85"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/train_pi05.py",
+      "bytes": 4579,
+      "sha256": "21f302cca64d36c563cc17dacac2fc2f84a3b7d8eb34a5a4cf78fa7527ce10da",
+      "original_sha256": "ff6b807c8e84252ef55f35a137336f5c93cf89505aeb32db7ae488845a1ac9ca"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/utils/__init__.py",
+      "bytes": 390,
+      "sha256": "6942ee7baf1db45b75a6e29765e67dfdf7a63d823b0c6621cfe347d79e598a54",
+      "original_sha256": "6942ee7baf1db45b75a6e29765e67dfdf7a63d823b0c6621cfe347d79e598a54"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/utils/importer.py",
+      "bytes": 3015,
+      "sha256": "f7749691728e240bbb1556855d3e352d8b47b4baabe29f2184ad45d7166b9da4",
+      "original_sha256": "f7749691728e240bbb1556855d3e352d8b47b4baabe29f2184ad45d7166b9da4"
+    },
+    {
+      "path": "source/isaaclab_tasks/isaaclab_tasks/utils/parse_cfg.py",
+      "bytes": 9189,
+      "sha256": "c27b22388d02c1e0a740cd9e8a75fa8aac963c0a3f39f70801e2ace3f5a26b5e",
+      "original_sha256": "c27b22388d02c1e0a740cd9e8a75fa8aac963c0a3f39f70801e2ace3f5a26b5e"
+    },
+    {
+      "path": "standalone",
+      "bytes": 478,
+      "sha256": "5f4e0cb30607d17787a48ecab77ab19d6b60bd668b13b4ef4031fe11fb9e0168"
+    },
+    {
+      "path": "tests/test_distribution.py",
+      "bytes": 9762,
+      "sha256": "6d013c61300897bcccef368928dba426abaf26ce0024f4b143eba8cb77d8a2c9"
+    },
+    {
+      "path": "tools/check_local_bundle.py",
+      "bytes": 3808,
+      "sha256": "6cd51c4a81899655ff158087edd9cfaa9ceeedb17e82f6a5080edc4b78a46028"
+    },
+    {
+      "path": "tools/download_artifacts.py",
+      "bytes": 5035,
+      "sha256": "1c0383662e838b1fd2b28ff4dee422958b15764a246f32865986f523277ff014"
+    },
+    {
+      "path": "tools/install_into_isaaclab.py",
+      "bytes": 3276,
+      "sha256": "ce5748c402d637fb7b2006e091f372dbe6941bfd1a5e026390db7ff2425a1e98"
+    },
+    {
+      "path": "tools/manage_artifacts.py",
+      "bytes": 15378,
+      "sha256": "feab76dd9b63201d24de6b2c80751badde284fe5f05178065873dca42670635d"
+    },
+    {
+      "path": "tools/refresh_source_manifest.py",
+      "bytes": 1786,
+      "sha256": "889b376a9ddc8a816b79b0e1cc022aa05d333708b58a91fea58baaee335e3cff"
+    },
+    {
+      "path": "tools/test_manage_artifacts.py",
+      "bytes": 5086,
+      "sha256": "60c59da981ad383a800c19b99ea08946a8576091c015ce89289e779c63632847"
+    },
+    {
+      "path": "tools/test_portable_release.py",
+      "bytes": 4114,
+      "sha256": "b008e3efea0ba34dd4b52a029f52565bc8d65ebd327d2751ab53b8a955941793"
+    },
+    {
+      "path": "tools/validate_release.py",
+      "bytes": 5392,
+      "sha256": "e1df33dad61524d289cad43669e3a504f56fea6237f04fcade12113f5602de3c"
+    },
+    {
+      "path": "upstream.lock.json",
+      "bytes": 722,
+      "sha256": "f732e90bfe2406fddc9645e05a3103af1939fb8b90ead98418e1d82c632a2341"
+    }
+  ],
+  "portable_path_replacements": {
+    "scripts/tools/evaluate_chair_final_ablation.py": 2,
+    "scripts/tools/evaluate_takingballs_paper_tables.py": 5,
+    "scripts/tools/serve_easy_desk_pi05.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/collect_and_train.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/paths.py": 6,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/train_qwen_adapter.py": 2,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/a100_paths.py": 2,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/evaluate_quality40.py": 2,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/run_physical_groot_pilot.py": 2,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/train_coordinator_vlm_qwen.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/train_ready_head_bootstrap.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Easy_Desk_v3/train_ready_head_bootstrap.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/a100_paths.py": 3,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/train_qwen_adapter.py": 4,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/collect_demonstrations.py": 2,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/evaluate_groot.py": 3,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/evaluate_learned_only.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/evaluate_visual_done.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/evaluate_visual_done_heldout.py": 3,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/finish_collection.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/train.py": 2,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/train_causal_controls_final.py": 2,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/train_clean_final.py": 2,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/train_dense_done_head_correction.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/train_dense_final.py": 2,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/TakingBalls/train_discrete_head_bootstrap.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/serve_groot_desk.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/serve_groot_official.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/train_groot_official.py": 2,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/PegInHole_Easy_Desk_v3/dataset.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/PegInHole_Easy_Desk_v3/train_a100.py": 2,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/PegInHole_Easy_Desk_v3/train_blackwell.py": 2,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/PegInHole_Easy_Desk_v3/train_blackwell_resume.py": 2,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBalls/evaluate.py": 2,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBalls/train.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsCartesianRotvec/train.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/TakingBallsPhysics/train.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/prepare_pi05_dataset.py": 1,
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/pi/pi05/train_pi05.py": 1
+  },
+  "portable_adapter_overrides": [
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/CoverObjects_FourAgents_v2/paths.py",
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/FlipBoxes_v2/a100_paths.py",
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/a100_paths.py"
+  ],
+  "restored_from_local_source_checkout": [
+    "source/isaaclab_tasks/isaaclab_tasks/manager_based/vla/groot/PegInHole_Middle_Chair_v1/multi_agent_pi05_policy.py"
+  ],
+  "portable_test_updates": [
+    "scripts/tools/test/test_coverobjects_contract.py"
+  ],
+  "selected_entrypoints": [
+    "scripts/environments/state_machine/flip_boxes_ik.py",
+    "scripts/environments/state_machine/cover_objects_hybrid_rollout.py",
+    "scripts/environments/state_machine/cover_objects_teacher.py",
+    "scripts/environments/state_machine/cover_objects_preflight.py",
+    "scripts/environments/state_machine/desk_assembly_ee_teacher.py",
+    "scripts/environments/state_machine/desk_assembly_groot_eval.py",
+    "scripts/environments/state_machine/chair_assembly_ee_teacher.py",
+    "scripts/environments/state_machine/chair_assembly_motion_planner.py",
+    "scripts/environments/state_machine/chair_phase_diagnostics.py",
+    "scripts/environments/state_machine/taking_balls_ik.py",
+    "scripts/environments/state_machine/taking_balls_paper_runtime.py",
+    "scripts/environments/state_machine/taking_balls_groot_paper_instrumented.py",
+    "scripts/environments/state_machine/taking_balls_pi05_paper_instrumented.py",
+    "scripts/environments/state_machine/taking_balls_pi05_cartesian_rotvec.py",
+    "scripts/environments/state_machine/taking_balls_groot.py",
+    "scripts/tools/desk_assembly_groot_eval.py",
+    "scripts/tools/evaluate_chair_final_ablation.py",
+    "scripts/tools/chair_table23_protocol.py",
+    "scripts/tools/evaluate_takingballs_paper_tables.py",
+    "scripts/tools/takingballs_paper_instrumentation.py",
+    "scripts/tools/aggregate_takingballs_paper_tables.py",
+    "scripts/tools/takingballs_eval_artifacts.py",
+    "scripts/tools/serve_easy_desk_pi05.py",
+    "scripts/tools/test/test_coverobjects_contract.py",
+    "scripts/tools/test/test_flipboxes_joint_action_contract.py",
+    "scripts/tools/test/test_flipboxes_staged_policy_coordinator.py",
+    "scripts/tools/test/test_flipboxes_staged_policy_execution.py",
+    "scripts/tools/test_chair_memory_predecessor_contract.py",
+    "scripts/tools/test_aggregate_takingballs_paper_tables.py",
+    "scripts/tools/test_takingballs_eval_artifacts.py"
+  ],
+  "verification_scope": "Static dependency closure, syntax and file integrity. GPU execution is not part of release assembly.",
+  "artifact_catalog": "artifact_catalog.json",
+  "artifact_manifest": "artifact_manifest.json",
+  "large_file_parts": "large_file_parts.json",
+  "distribution_tools_version": "0.1.0",
+  "original_artifact_bytes_modified": false
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multiagent-vla"
+version = "0.1.0"
+description = "Physical-dependency benchmark tools for multi-agent VLA manipulation"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+mavla = "mavla.cli:main"
+
+[tool.setuptools]
+packages = ["mavla"]
+py-modules = ["mavla_paths"]

@@ -1,0 +1,22 @@
+{
+  "IsaacLab": {
+    "repository": "https://github.com/isaac-sim/IsaacLab",
+    "commit": "3e73d6dd79080fd7632488c061052a6edd52e230",
+    "has_tracked_modifications": true
+  },
+  "Isaac-GR00T": {
+    "repository": "https://github.com/NVIDIA/Isaac-GR00T",
+    "commit": "4af2b622892f7dcb5aae5a3fb70bcb02dc217b96",
+    "has_tracked_modifications": false
+  },
+  "openpi": {
+    "repository": "https://github.com/Physical-Intelligence/openpi",
+    "commit": "215abfb217dbac7d5f1273282331b9b1866c0479",
+    "has_tracked_modifications": false
+  },
+  "Qwen2.5-VL": {
+    "repository": "https://github.com/QwenLM/Qwen2.5-VL",
+    "commit": "96588727e44c78b25ba03ea03b8e12f7e64fd0da",
+    "has_tracked_modifications": false
+  }
+}

@@ -1,0 +1,17 @@
+# Lightweight benchmark tooling. Install simulator/model dependencies in their own environments.
+numpy>=1.26,<3
+scipy>=1.11
+Pillow>=10
+pyzmq>=25
+msgpack>=1
+msgpack-numpy>=0.4.8
+websockets>=13
+PyYAML>=6
+requests>=2.31
+av>=12
+imageio>=2.34
+imageio-ffmpeg>=0.4.9
+pandas>=2.1
+pyarrow>=15
+# torch/gymnasium/pxr: supplied by Isaac Lab / Isaac Sim.
+# gr00t, openpi, transformers/peft/qwenvl: supplied by the pinned upstream environments.

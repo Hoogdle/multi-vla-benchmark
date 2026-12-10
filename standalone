@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+MAVLA_RELEASE_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+export MAVLA_RELEASE_ROOT
+profile="$MAVLA_RELEASE_ROOT/.support/runtime_env.sh"
+if [[ ! -f "$profile" ]]; then
+  printf '%s\n' 'Local runtime bundle is absent. Follow docs/INSTALLATION.md for a public checkout.' >&2
+  exit 2
+fi
+source "$profile"
+cd "$MAVLA_RELEASE_ROOT"
+if [[ "${1:-}" == exec ]]; then
+  shift
+  exec "$@"
+fi
+exec "$MAVLA_ISAAC_PYTHON" -m mavla "$@"

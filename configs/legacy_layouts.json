@@ -1,0 +1,5 @@
+{
+  "description": "Compatibility data only. These archived locations are never read or created by the distribution tools.",
+  "workspace_roots": ["/home/delee", "/home/ai-core/lde", "/gpfsai/home/ai-core/lde", "/home/unist/lde"],
+  "isaaclab_subdirectory": "IsaacLab"
+}

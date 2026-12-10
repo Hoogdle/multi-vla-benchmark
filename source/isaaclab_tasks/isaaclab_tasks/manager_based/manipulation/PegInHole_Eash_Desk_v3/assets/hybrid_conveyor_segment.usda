@@ -1,0 +1,19 @@
+#usda 1.0
+(
+    defaultPrim = "ConveyorSegment"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+# Keep the referenced module one level below the spawn root. IsaacLab authors
+# translation/rotation/scale on the outer root; the nested prim therefore
+# retains the source module's own 180-degree orientation and 2x belt-width
+# transform. At uniform 0.5 scale this becomes one matching 1 m module.
+def Xform "ConveyorSegment"
+{
+    def Xform "Module" (
+        prepend references = @hybrid_conveyor.usd@</World/ConveyorTrack>
+    )
+    {
+    }
+}
